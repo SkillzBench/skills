@@ -757,7 +757,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [ponytail-review-1b46c5](./skills/ponytail-review-1b46c5/SKILL.md) | coding-testing | MIT | -22.50pp | [page](https://skillzbench.com/skills/ponytail-review-1b46c5) |
 | [popups](./skills/popups/SKILL.md) | marketing-seo | MIT | -25.00pp | [page](https://skillzbench.com/skills/popups) |
 | [portfolio-case-study-writer](./skills/portfolio-case-study-writer/SKILL.md) | writing-content | MIT | — | [page](https://skillzbench.com/skills/portfolio-case-study-writer) |
-| [position-sizer](./skills/position-sizer/SKILL.md) | spreadsheets-data | MIT | +0.00pp | [page](https://skillzbench.com/skills/position-sizer) |
+| [position-sizer](./skills/position-sizer/SKILL.md) | spreadsheets-data | MIT | — | [page](https://skillzbench.com/skills/position-sizer) |
 | [postgres-adopt](./skills/postgres-adopt/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/postgres-adopt) |
 | [postmortem](./skills/postmortem/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/postmortem) |
 | [ppt](./skills/ppt/SKILL.md) | presentations-slides | MIT | — | [page](https://skillzbench.com/skills/ppt) |
