@@ -455,9 +455,9 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [feedback-learning](./skills/feedback-learning/SKILL.md) | agents-meta | MIT | +0.00pp | [page](https://skillzbench.com/skills/feedback-learning) |
 | [feishu-notify](./skills/feishu-notify/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/feishu-notify) |
 | [ffmpeg-skill](./skills/ffmpeg-skill/SKILL.md) | video-motion | MIT | — | [page](https://skillzbench.com/skills/ffmpeg-skill) |
-| [figure-composer](./skills/figure-composer/SKILL.md) | images-graphics | Apache-2.0 | — | [page](https://skillzbench.com/skills/figure-composer) |
+| [figure-composer](./skills/figure-composer/SKILL.md) | images-graphics | Apache-2.0 | +0.00pp | [page](https://skillzbench.com/skills/figure-composer) |
 | [figure-description](./skills/figure-description/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/figure-description) |
-| [figure-style](./skills/figure-style/SKILL.md) | images-graphics | Apache-2.0 | — | [page](https://skillzbench.com/skills/figure-style) |
+| [figure-style](./skills/figure-style/SKILL.md) | images-graphics | Apache-2.0 | +0.00pp | [page](https://skillzbench.com/skills/figure-style) |
 | [financial-model](./skills/financial-model/SKILL.md) | data-analysis | LicenseRef-AIQ-Labs-Seed | +0.00pp | [page](https://skillzbench.com/skills/financial-model) |
 | [financial-statements](./skills/financial-statements/SKILL.md) | data-analysis | LicenseRef-AIQ-Labs-Seed | +25.00pp | [page](https://skillzbench.com/skills/financial-statements) |
 | [find-animation-opportunities](./skills/find-animation-opportunities/SKILL.md) | web-design-frontend | MIT | -25.00pp | [page](https://skillzbench.com/skills/find-animation-opportunities) |
@@ -660,7 +660,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [manifoldbt-backtester](./skills/manifoldbt-backtester/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/manifoldbt-backtester) |
 | [manimce-best-practices](./skills/manimce-best-practices/SKILL.md) | coding-testing | MIT | +25.00pp | [page](https://skillzbench.com/skills/manimce-best-practices) |
 | [map-systems](./skills/map-systems/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/map-systems) |
-| [marketing-council](./skills/marketing-council/SKILL.md) | marketing-seo | MIT | -4.17pp | [page](https://skillzbench.com/skills/marketing-council) |
+| [marketing-council](./skills/marketing-council/SKILL.md) | marketing-seo | MIT | +0.00pp | [page](https://skillzbench.com/skills/marketing-council) |
 | [marketing-ideas](./skills/marketing-ideas/SKILL.md) | marketing-seo | MIT | -12.50pp | [page](https://skillzbench.com/skills/marketing-ideas) |
 | [marketing-psychology](./skills/marketing-psychology/SKILL.md) | marketing-seo | MIT | +25.00pp | [page](https://skillzbench.com/skills/marketing-psychology) |
 | [market-research](./skills/market-research/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/market-research) |
