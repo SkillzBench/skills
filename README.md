@@ -37,8 +37,8 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [adaptive-learning-playbook](./skills/adaptive-learning-playbook/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/adaptive-learning-playbook) |
 | [adaptyv](./skills/adaptyv/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/adaptyv) |
 | [ad-creative-5d81bb](./skills/ad-creative-5d81bb/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/ad-creative-5d81bb) |
-| [add-educational-comments](./skills/add-educational-comments/SKILL.md) | education-learning | MIT | — | [page](https://skillzbench.com/skills/add-educational-comments) |
-| [addiction-self-assessment](./skills/addiction-self-assessment/SKILL.md) | education-learning | MIT | — | [page](https://skillzbench.com/skills/addiction-self-assessment) |
+| [add-educational-comments](./skills/add-educational-comments/SKILL.md) | education-learning | MIT | +0.00pp | [page](https://skillzbench.com/skills/add-educational-comments) |
+| [addiction-self-assessment](./skills/addiction-self-assessment/SKILL.md) | education-learning | MIT | +0.00pp | [page](https://skillzbench.com/skills/addiction-self-assessment) |
 | [adding-device-support](./skills/adding-device-support/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/adding-device-support) |
 | [adding-ty-diagnostics](./skills/adding-ty-diagnostics/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/adding-ty-diagnostics) |
 | [add-product-e2e-eval](./skills/add-product-e2e-eval/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/add-product-e2e-eval) |
@@ -112,7 +112,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [animation-vocabulary](./skills/animation-vocabulary/SKILL.md) | web-design-frontend | MIT | +0.00pp | [page](https://skillzbench.com/skills/animation-vocabulary) |
 | [anndata](./skills/anndata/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/anndata) |
 | [ant](./skills/ant/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/ant) |
-| [anti-ui-slop](./skills/anti-ui-slop/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/anti-ui-slop) |
+| [anti-ui-slop](./skills/anti-ui-slop/SKILL.md) | web-design-frontend | MIT | +37.50pp | [page](https://skillzbench.com/skills/anti-ui-slop) |
 | [api-and-interface-design](./skills/api-and-interface-design/SKILL.md) | coding-testing | MIT | +5.00pp | [page](https://skillzbench.com/skills/api-and-interface-design) |
 | [api-design](./skills/api-design/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/api-design) |
 | [apify-product-lookup](./skills/apify-product-lookup/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/apify-product-lookup) |
@@ -208,7 +208,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [brandkit](./skills/brandkit/SKILL.md) | images-graphics | MIT | -10.42pp | [page](https://skillzbench.com/skills/brandkit) |
 | [brand-landingpage](./skills/brand-landingpage/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/brand-landingpage) |
 | [brand-voice](./skills/brand-voice/SKILL.md) | writing-content | MIT | -12.50pp | [page](https://skillzbench.com/skills/brand-voice) |
-| [breadth-chart-analyst](./skills/breadth-chart-analyst/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/breadth-chart-analyst) |
+| [breadth-chart-analyst](./skills/breadth-chart-analyst/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/breadth-chart-analyst) |
 | [breakout-trade-planner](./skills/breakout-trade-planner/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/breakout-trade-planner) |
 | [break-ui](./skills/break-ui/SKILL.md) | web-design-frontend | MIT | +0.00pp | [page](https://skillzbench.com/skills/break-ui) |
 | [brevo-automation](./skills/brevo-automation/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/brevo-automation) |
@@ -222,7 +222,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [bundle-analysis](./skills/bundle-analysis/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/bundle-analysis) |
 | [bun-runtime](./skills/bun-runtime/SKILL.md) | coding-testing | MIT | +14.29pp | [page](https://skillzbench.com/skills/bun-runtime) |
 | [business-plan](./skills/business-plan/SKILL.md) | writing-content | LicenseRef-AIQ-Labs-Seed | +12.50pp | [page](https://skillzbench.com/skills/business-plan) |
-| [caching](./skills/caching/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/caching) |
+| [caching](./skills/caching/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/caching) |
 | [cal-com-automation](./skills/cal-com-automation/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/cal-com-automation) |
 | [calendly-automation](./skills/calendly-automation/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/calendly-automation) |
 | [canva-automation](./skills/canva-automation/SKILL.md) | images-graphics | MIT | — | [page](https://skillzbench.com/skills/canva-automation) |
@@ -261,16 +261,16 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [clean-code](./skills/clean-code/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/clean-code) |
 | [c-level-skills](./skills/c-level-skills/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/c-level-skills) |
 | [clinical-reports](./skills/clinical-reports/SKILL.md) | documents | MIT | +0.00pp | [page](https://skillzbench.com/skills/clinical-reports) |
-| [close](./skills/close/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/close) |
+| [close](./skills/close/SKILL.md) | productivity-automation | MIT | +12.50pp | [page](https://skillzbench.com/skills/close) |
 | [codebase-design](./skills/codebase-design/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/codebase-design) |
-| [code-coverage-with-gcov](./skills/code-coverage-with-gcov/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/code-coverage-with-gcov) |
+| [code-coverage-with-gcov](./skills/code-coverage-with-gcov/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/code-coverage-with-gcov) |
 | [code-documenter](./skills/code-documenter/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/code-documenter) |
 | [code-oss-logs](./skills/code-oss-logs/SKILL.md) | coding-testing | MIT | -50.00pp | [page](https://skillzbench.com/skills/code-oss-logs) |
 | [code-review](./skills/code-review/SKILL.md) | coding-testing | MIT | +14.29pp | [page](https://skillzbench.com/skills/code-review) |
 | [code-review-and-quality](./skills/code-review-and-quality/SKILL.md) | coding-testing | MIT | +4.17pp | [page](https://skillzbench.com/skills/code-review-and-quality) |
 | [code-simplification](./skills/code-simplification/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/code-simplification) |
-| [code-to-diagram](./skills/code-to-diagram/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/code-to-diagram) |
-| [code-understanding](./skills/code-understanding/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/code-understanding) |
+| [code-to-diagram](./skills/code-to-diagram/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/code-to-diagram) |
+| [code-understanding](./skills/code-understanding/SKILL.md) | security | MIT | +12.50pp | [page](https://skillzbench.com/skills/code-understanding) |
 | [coding-standards](./skills/coding-standards/SKILL.md) | coding-testing | MIT | -0.62pp | [page](https://skillzbench.com/skills/coding-standards) |
 | [cognitive-doc-design](./skills/cognitive-doc-design/SKILL.md) | writing-content | MIT | — | [page](https://skillzbench.com/skills/cognitive-doc-design) |
 | [cold-email-writer](./skills/cold-email-writer/SKILL.md) | writing-content | MIT | +0.00pp | [page](https://skillzbench.com/skills/cold-email-writer) |
@@ -304,7 +304,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [context-audit](./skills/context-audit/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/context-audit) |
 | [context-engineering](./skills/context-engineering/SKILL.md) | agents-meta | MIT | +0.00pp | [page](https://skillzbench.com/skills/context-engineering) |
 | [context-restore](./skills/context-restore/SKILL.md) | agents-meta | MIT | -25.00pp | [page](https://skillzbench.com/skills/context-restore) |
-| [context-save](./skills/context-save/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/context-save) |
+| [context-save](./skills/context-save/SKILL.md) | agents-meta | MIT | +25.00pp | [page](https://skillzbench.com/skills/context-save) |
 | [continuous-discovery](./skills/continuous-discovery/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/continuous-discovery) |
 | [contract-and-proposal-writer](./skills/contract-and-proposal-writer/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/contract-and-proposal-writer) |
 | [contrarian-setup-gate](./skills/contrarian-setup-gate/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/contrarian-setup-gate) |
@@ -377,7 +377,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [design-code-architecture](./skills/design-code-architecture/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/design-code-architecture) |
 | [design-everyday-things](./skills/design-everyday-things/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/design-everyday-things) |
 | [design-guide](./skills/design-guide/SKILL.md) | web-design-frontend | MIT | +0.00pp | [page](https://skillzbench.com/skills/design-guide) |
-| [design-motion](./skills/design-motion/SKILL.md) | video-motion | MIT | -17.14pp | [page](https://skillzbench.com/skills/design-motion) |
+| [design-motion](./skills/design-motion/SKILL.md) | video-motion | MIT | +10.00pp | [page](https://skillzbench.com/skills/design-motion) |
 | [design-philosophy](./skills/design-philosophy/SKILL.md) | web-design-frontend | MIT | +25.00pp | [page](https://skillzbench.com/skills/design-philosophy) |
 | [design-system-starter](./skills/design-system-starter/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/design-system-starter) |
 | [design-taste-frontend-v1](./skills/design-taste-frontend-v1/SKILL.md) | web-design-frontend | MIT | +0.00pp | [page](https://skillzbench.com/skills/design-taste-frontend-v1) |
@@ -398,7 +398,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [doc-maintenance](./skills/doc-maintenance/SKILL.md) | documents | MIT | +0.00pp | [page](https://skillzbench.com/skills/doc-maintenance) |
 | [documentation-and-adrs](./skills/documentation-and-adrs/SKILL.md) | documents | MIT | +0.00pp | [page](https://skillzbench.com/skills/documentation-and-adrs) |
 | [documentation-lookup](./skills/documentation-lookup/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/documentation-lookup) |
-| [document-generate](./skills/document-generate/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/document-generate) |
+| [document-generate](./skills/document-generate/SKILL.md) | documents | MIT | +0.00pp | [page](https://skillzbench.com/skills/document-generate) |
 | [domain-authentication](./skills/domain-authentication/SKILL.md) | email-communication | MIT | — | [page](https://skillzbench.com/skills/domain-authentication) |
 | [domain-driven-design](./skills/domain-driven-design/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/domain-driven-design) |
 | [domain-modeling](./skills/domain-modeling/SKILL.md) | coding-testing | MIT | -4.17pp | [page](https://skillzbench.com/skills/domain-modeling) |
@@ -450,7 +450,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [fair-esm2](./skills/fair-esm2/SKILL.md) | research-analysis | Apache-2.0 | — | [page](https://skillzbench.com/skills/fair-esm2) |
 | [fal-ai-media](./skills/fal-ai-media/SKILL.md) | video-motion | MIT | — | [page](https://skillzbench.com/skills/fal-ai-media) |
 | [feature-flags-0d4765](./skills/feature-flags-0d4765/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/feature-flags-0d4765) |
-| [feature-spec](./skills/feature-spec/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/feature-spec) |
+| [feature-spec](./skills/feature-spec/SKILL.md) | productivity-automation | MIT | +0.00pp | [page](https://skillzbench.com/skills/feature-spec) |
 | [feature-tryouts](./skills/feature-tryouts/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/feature-tryouts) |
 | [feedback-learning](./skills/feedback-learning/SKILL.md) | agents-meta | MIT | +0.00pp | [page](https://skillzbench.com/skills/feedback-learning) |
 | [feishu-notify](./skills/feishu-notify/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/feishu-notify) |
@@ -477,11 +477,11 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [follow-up-results](./skills/follow-up-results/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/follow-up-results) |
 | [formula-derivation](./skills/formula-derivation/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/formula-derivation) |
 | [founder-brand](./skills/founder-brand/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/founder-brand) |
-| [founder-cfo](./skills/founder-cfo/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/founder-cfo) |
+| [founder-cfo](./skills/founder-cfo/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/founder-cfo) |
 | [founder-launch](./skills/founder-launch/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/founder-launch) |
 | [founder-marketing](./skills/founder-marketing/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/founder-marketing) |
 | [founder-offer](./skills/founder-offer/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/founder-offer) |
-| [founder-pricing](./skills/founder-pricing/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/founder-pricing) |
+| [founder-pricing](./skills/founder-pricing/SKILL.md) | research-analysis | MIT | +20.83pp | [page](https://skillzbench.com/skills/founder-pricing) |
 | [fraimz](./skills/fraimz/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/fraimz) |
 | [frida](./skills/frida/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/frida) |
 | [frontend-patterns](./skills/frontend-patterns/SKILL.md) | web-design-frontend | MIT | +0.00pp | [page](https://skillzbench.com/skills/frontend-patterns) |
@@ -557,7 +557,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [handoff](./skills/handoff/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/handoff) |
 | [hard-call](./skills/hard-call/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/hard-call) |
 | [header-cycle-breaker](./skills/header-cycle-breaker/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/header-cycle-breaker) |
-| [health](./skills/health/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/health) |
+| [health](./skills/health/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/health) |
 | [heap-snapshot-analysis](./skills/heap-snapshot-analysis/SKILL.md) | coding-testing | MIT | -13.33pp | [page](https://skillzbench.com/skills/heap-snapshot-analysis) |
 | [high-end-visual-design](./skills/high-end-visual-design/SKILL.md) | web-design-frontend | MIT | -25.00pp | [page](https://skillzbench.com/skills/high-end-visual-design) |
 | [high-output-management](./skills/high-output-management/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/high-output-management) |
@@ -650,7 +650,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [ligandmpnn](./skills/ligandmpnn/SKILL.md) | research-analysis | Apache-2.0 | — | [page](https://skillzbench.com/skills/ligandmpnn) |
 | [lingo](./skills/lingo/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/lingo) |
 | [literature-review](./skills/literature-review/SKILL.md) | research-analysis | Apache-2.0 | — | [page](https://skillzbench.com/skills/literature-review) |
-| [log-error-digest](./skills/log-error-digest/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/log-error-digest) |
+| [log-error-digest](./skills/log-error-digest/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/log-error-digest) |
 | [m365-entra-attack](./skills/m365-entra-attack/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/m365-entra-attack) |
 | [made-to-stick](./skills/made-to-stick/SKILL.md) | writing-content | MIT | — | [page](https://skillzbench.com/skills/made-to-stick) |
 | [maintain](./skills/maintain/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/maintain) |
@@ -700,7 +700,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [multi-reviewer-patterns](./skills/multi-reviewer-patterns/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/multi-reviewer-patterns) |
 | [naming-analyzer](./skills/naming-analyzer/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/naming-analyzer) |
 | [naval-perspective](./skills/naval-perspective/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/naval-perspective) |
-| [negotiation](./skills/negotiation/SKILL.md) | sales-crm | MIT | — | [page](https://skillzbench.com/skills/negotiation) |
+| [negotiation](./skills/negotiation/SKILL.md) | sales-crm | MIT | +0.00pp | [page](https://skillzbench.com/skills/negotiation) |
 | [nextjs-turbopack](./skills/nextjs-turbopack/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/nextjs-turbopack) |
 | [nft-standards](./skills/nft-standards/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/nft-standards) |
 | [notification-design](./skills/notification-design/SKILL.md) | email-communication | MIT | — | [page](https://skillzbench.com/skills/notification-design) |
@@ -716,7 +716,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [onboarding-emails](./skills/onboarding-emails/SKILL.md) | email-communication | MIT | — | [page](https://skillzbench.com/skills/onboarding-emails) |
 | [onboarding-optimization](./skills/onboarding-optimization/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/onboarding-optimization) |
 | [one-page-marketing](./skills/one-page-marketing/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/one-page-marketing) |
-| [open](./skills/open/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/open) |
+| [open](./skills/open/SKILL.md) | productivity-automation | MIT | +25.00pp | [page](https://skillzbench.com/skills/open) |
 | [openapi-to-typescript](./skills/openapi-to-typescript/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/openapi-to-typescript) |
 | [open-code-review-delegate](./skills/open-code-review-delegate/SKILL.md) | coding-testing | Apache-2.0 | — | [page](https://skillzbench.com/skills/open-code-review-delegate) |
 | [open-code-review-delegate-6c9fbf](./skills/open-code-review-delegate-6c9fbf/SKILL.md) | coding-testing | Apache-2.0 | — | [page](https://skillzbench.com/skills/open-code-review-delegate-6c9fbf) |
@@ -862,12 +862,12 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [scenario-godot-2d](./skills/scenario-godot-2d/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/scenario-godot-2d) |
 | [scenario-godot-audio](./skills/scenario-godot-audio/SKILL.md) | audio-music | MIT | — | [page](https://skillzbench.com/skills/scenario-godot-audio) |
 | [scenario-godot-gameplay](./skills/scenario-godot-gameplay/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/scenario-godot-gameplay) |
-| [scenario-godot-pipeline-automation](./skills/scenario-godot-pipeline-automation/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/scenario-godot-pipeline-automation) |
-| [scenario-godot-ui](./skills/scenario-godot-ui/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/scenario-godot-ui) |
+| [scenario-godot-pipeline-automation](./skills/scenario-godot-pipeline-automation/SKILL.md) | devops-cloud | MIT | +0.00pp | [page](https://skillzbench.com/skills/scenario-godot-pipeline-automation) |
+| [scenario-godot-ui](./skills/scenario-godot-ui/SKILL.md) | coding-testing | MIT | -25.00pp | [page](https://skillzbench.com/skills/scenario-godot-ui) |
 | [scgpt](./skills/scgpt/SKILL.md) | research-analysis | Apache-2.0 | — | [page](https://skillzbench.com/skills/scgpt) |
 | [scorecard-marketing](./skills/scorecard-marketing/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/scorecard-marketing) |
 | [scvi-tools](./skills/scvi-tools/SKILL.md) | research-analysis | Apache-2.0 | — | [page](https://skillzbench.com/skills/scvi-tools) |
-| [sector-analyst](./skills/sector-analyst/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/sector-analyst) |
+| [sector-analyst](./skills/sector-analyst/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/sector-analyst) |
 | [security-and-hardening](./skills/security-and-hardening/SKILL.md) | security | MIT | +0.00pp | [page](https://skillzbench.com/skills/security-and-hardening) |
 | [security-review](./skills/security-review/SKILL.md) | security | MIT | +25.00pp | [page](https://skillzbench.com/skills/security-review) |
 | [self-improvement](./skills/self-improvement/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/self-improvement) |
@@ -891,7 +891,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [shipping-and-launch](./skills/shipping-and-launch/SKILL.md) | devops-cloud | MIT | +0.00pp | [page](https://skillzbench.com/skills/shipping-and-launch) |
 | [shipping-build-artifacts](./skills/shipping-build-artifacts/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/shipping-build-artifacts) |
 | [signal-detector](./skills/signal-detector/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/signal-detector) |
-| [skill-development](./skills/skill-development/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/skill-development) |
+| [skill-development](./skills/skill-development/SKILL.md) | agents-meta | MIT | +0.00pp | [page](https://skillzbench.com/skills/skill-development) |
 | [skillevaluator](./skills/skillevaluator/SKILL.md) | agents-meta | Apache-2.0 | — | [page](https://skillzbench.com/skills/skillevaluator) |
 | [skill-host-compat](./skills/skill-host-compat/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/skill-host-compat) |
 | [skill-improver](./skills/skill-improver/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/skill-improver) |
@@ -959,7 +959,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [taleb-perspective](./skills/taleb-perspective/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/taleb-perspective) |
 | [tdd](./skills/tdd/SKILL.md) | coding-testing | MIT | -25.00pp | [page](https://skillzbench.com/skills/tdd) |
 | [teach](./skills/teach/SKILL.md) | education-learning | MIT | +8.33pp | [page](https://skillzbench.com/skills/teach) |
-| [technical-analyst](./skills/technical-analyst/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/technical-analyst) |
+| [technical-analyst](./skills/technical-analyst/SKILL.md) | research-analysis | MIT | +28.57pp | [page](https://skillzbench.com/skills/technical-analyst) |
 | [technical-analyst-a153d3](./skills/technical-analyst-a153d3/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/technical-analyst-a153d3) |
 | [terminal-bench-loop](./skills/terminal-bench-loop/SKILL.md) | coding-testing | MIT | +25.00pp | [page](https://skillzbench.com/skills/terminal-bench-loop) |
 | [test](./skills/test/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/test) |
@@ -1037,7 +1037,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [workflow-general-debugging](./skills/workflow-general-debugging/SKILL.md) | coding-testing | MIT | +12.50pp | [page](https://skillzbench.com/skills/workflow-general-debugging) |
 | [workflow-gerrit-fix](./skills/workflow-gerrit-fix/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/workflow-gerrit-fix) |
 | [working-with-legacy-code](./skills/working-with-legacy-code/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/working-with-legacy-code) |
-| [work-status](./skills/work-status/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/work-status) |
+| [work-status](./skills/work-status/SKILL.md) | productivity-automation | MIT | +12.50pp | [page](https://skillzbench.com/skills/work-status) |
 | [work-unit-commits](./skills/work-unit-commits/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/work-unit-commits) |
 | [work-unit-commits-b1ff95](./skills/work-unit-commits-b1ff95/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/work-unit-commits-b1ff95) |
 | [write-skill](./skills/write-skill/SKILL.md) | agents-meta | MIT | +12.50pp | [page](https://skillzbench.com/skills/write-skill) |
