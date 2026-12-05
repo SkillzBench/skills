@@ -112,6 +112,12 @@ Events produce your highest-proof content — capture it deliberately:
 - **Writing off "events" after one bad conference.** Each event is its own ecosystem — judge them individually, not as a single channel.
 - **Chasing the biggest conferences.** Size correlates with noise and audience dilution, not ROI — niche and regional events often win on cost-per-qualified-meeting.
 
+## Tool Integrations
+
+For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); webinar platforms are listed under [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
+
+- **AXL** ◆: live and automated webinars tied to CRM and follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
+
 ## Related Skills
 
 - **launch** — the event is a launch moment (announcement, Product Hunt, go-live)
