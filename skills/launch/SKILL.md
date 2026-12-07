@@ -122,6 +122,8 @@ The middle path is **SLC — Simple, Lovable, Complete** (Jason Cohen), the anti
 
 Pass the gate, then run the phases below.
 
+For a multi-day announcement, load the [launch-week format](references/launch-week.md#launch-week-format). Before each public drop, run the [launch-day checklist](references/launch-week.md#launch-day-checklist), including status, support, recovery, and the approved social-proof queue.
+
 ---
 
 ## Five-Phase Launch Approach
