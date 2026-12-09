@@ -1,0 +1,7 @@
+# mcpa-certification
+
+[![SkillzBench](https://skillzbench.com/api/badge/mcpa-certification)](https://skillzbench.com/skills/mcpa-certification)
+
+AI-native tutor and onboarding workflow for the MCPA (Model Context Protocol Associate) certification in AI Engineering from Scratch. Use when a learner wants to prepare for the MCPA, resume their certification path, learn the next lesson interactively, run and verify practical labs, take the diagnostic or a full mock, or remediate weak exam domains from GitHub with Claude Code, Codex, ChatGPT, Cursor, or another agent.
+
+Mirrored from [skillzbench.com/skills/mcpa-certification](https://skillzbench.com/skills/mcpa-certification) — Trust Score, benchmarks and install options live there.
