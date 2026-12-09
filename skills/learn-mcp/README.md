@@ -1,0 +1,7 @@
+# learn-mcp
+
+[![SkillzBench](https://skillzbench.com/api/badge/learn-mcp)](https://skillzbench.com/skills/learn-mcp)
+
+Focused interactive tutor for the Model Context Protocol (MCP) path in AI Engineering from Scratch. Start or resume this route when a learner wants to build, secure, debug, verify, or operate MCP clients, servers, transports, gateways, registries, or conformance gates. Teaches one lesson per invocation and records wire evidence in MCP-LEARNING.md.
+
+Mirrored from [skillzbench.com/skills/learn-mcp](https://skillzbench.com/skills/learn-mcp) — Trust Score, benchmarks and install options live there.
