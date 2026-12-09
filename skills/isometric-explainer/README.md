@@ -1,0 +1,7 @@
+# isometric-explainer
+
+[![SkillzBench](https://skillzbench.com/api/badge/isometric-explainer)](https://skillzbench.com/skills/isometric-explainer)
+
+Builds an interactive isometric machine page. Each station of one invented machine stands for one step of a process. A pure, tested state model drives the motion, the readouts and the copy. The page has controls and a verification loop. Trigger phrases: "isometric explainer", "machine explainer", "explain this as a machine", "interactive isometric figure", "explorable explainer", "show how it works inside".
+
+Mirrored from [skillzbench.com/skills/isometric-explainer](https://skillzbench.com/skills/isometric-explainer) — Trust Score, benchmarks and install options live there.
