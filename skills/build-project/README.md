@@ -1,0 +1,7 @@
+# build-project
+
+[![SkillzBench](https://skillzbench.com/api/badge/build-project)](https://skillzbench.com/skills/build-project)
+
+Hands-on project tutor for the AI Engineering from Scratch Projects section. Guides a learner through one stage of a real project per session: read the stage lesson, predict, write the code, run the stage grader, reflect, and record progress in PROJECTS-LEARNING.md. Gives hints, never full solutions. Trigger phrases: "build a project", "next project stage", "continue my project", "start the research report agent".
+
+Mirrored from [skillzbench.com/skills/build-project](https://skillzbench.com/skills/build-project) — Trust Score, benchmarks and install options live there.
