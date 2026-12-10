@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/briefing)](https://skillzbench.com/skills/briefing)
 
-Compile the owner's daily brain briefing: recent brain delta and recall,
+Compile daily briefing with meeting context, active deals, and citation tracking
 
 Mirrored from [skillzbench.com/skills/briefing](https://skillzbench.com/skills/briefing) — Trust Score, benchmarks and install options live there.
