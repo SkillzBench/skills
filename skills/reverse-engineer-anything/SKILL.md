@@ -33,7 +33,8 @@ assume work stopped; read the guide's
 When the MCP connection drops, REA could not start, or a call returns
 `cleanup_incomplete`, a retryable capacity limit or `configuration_invalid`,
 follow its [recovery ladder](references/connection-and-recovery.md#recovery-ladder)
-before retrying, restarting or repairing.
+before retrying, restarting or repairing. For a target failure, use the
+[reported failure kind and retry class](references/connection-and-recovery.md#target-failures).
 
 Choose the installation owner before repairing registration. Plugin installs use
 [plugin recovery](references/connection-and-recovery.md#rea-installed-as-a-client-plugin);
@@ -115,14 +116,22 @@ explicit path or endpoint and do not need it.
   `dotnet-assembly`; extract a `.g.resources` member and inspect it as a
   resource set; decode its `.baml` views with `inspect_baml`. An assembly
   that references Google.Protobuf: `recover_protobuf_descriptors` returns its
-  `.proto` files and a FileDescriptorSet for capture decoding.
+  `.proto` files and a FileDescriptorSet for capture decoding. To map an
+  application's features, `inventory_managed_features` lists its enums,
+  the enum constants its calls pass (such as localization keys) and its
+  GUID literals, with CIL sites.
 - .NET resource set (`.resources`, such as a WPF assembly's `.g.resources`
   holding BAML): `inspect_artifact` without a provider, then
   `extract_artifact` for selected members. Serialized objects are listed by
   type and never deserialized. See
   [.NET resource sets](https://github.com/morluto/rea/blob/main/docs/guides/managed/dotnet-resources.md).
-- UEFI firmware volumes and NVAR stores: use bundled `inspect_artifact`.
-  For external firmware scanning or extraction on Linux, use
+- UEFI firmware volumes and NVRAM stores: use `inspect_uefi_firmware` for a map,
+  `extract_uefi_firmware` for selected files, and `inspect_uefi_nvram` for variable
+  stores. MCP returns a summary of the map or extraction. Page its retained
+  Evidence using the [UEFI view examples](references/native-and-artifacts.md#uefi-firmware-and-nvram),
+  or request `detail: "complete"` for the full result inline. Use `inspect_artifact`
+  for session container inventory. For
+  external firmware scanning or extraction on Linux, use
   `inspect_firmware_regions` or `extract_firmware` with caller-supplied
   Binwalk or Unblob. Extraction needs a caller-selected new absolute output
   directory. See the [firmware guide](https://github.com/morluto/rea/blob/main/docs/guides/firmware/firmware-analysis.md).
