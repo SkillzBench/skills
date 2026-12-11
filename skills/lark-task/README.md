@@ -1,0 +1,7 @@
+# lark-task
+
+[![SkillzBench](https://skillzbench.com/api/badge/lark-task)](https://skillzbench.com/skills/lark-task)
+
+"飞书任务：管理任务和清单。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员。当用户需要创建待办事项、查看任务列表、跟踪任务进度、管理项目清单或给他人分配任务时使用。"
+
+Mirrored from [skillzbench.com/skills/lark-task](https://skillzbench.com/skills/lark-task) — Trust Score, benchmarks and install options live there.
