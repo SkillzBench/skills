@@ -70,6 +70,8 @@ Two hosting rules that outrank format choice:
 - **The topic is the targeting.** "State of [category] 2026" attracts your ICP; "All about [your product]" attracts existing customers only. Pick topics your buyer would attend even if they'd never buy.
 - **Recurring beats one-off.** A monthly webinar or quarterly dinner compounds — audiences, promotion muscle, and content libraries build. A single big event evaporates.
 
+**Speakers, attendees, and sponsors as promoters.** Each one can announce the event to a network you can't buy. Make it a two-minute job: a card with their photo and the event's details plus a suggested post, sent when they confirm or register. A design template (Canva, Figma) and an email cover a handful of speakers for free.
+
 ## Attending (No Booth, No Stage)
 
 The zero-budget motion, and often the best ROI in the building:
