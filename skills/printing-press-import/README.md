@@ -1,0 +1,7 @@
+# printing-press-import
+
+[![SkillzBench](https://skillzbench.com/api/badge/printing-press-import)](https://skillzbench.com/skills/printing-press-import)
+
+Bring a published CLI from the public library into the internal library so it's identical to a freshly-generated copy — module path reverted, manuscripts placed alongside, ready for /printing-press-polish or /printing-press-emboss. Use when the public library has a CLI you don't have locally, or to recover from a broken/lost internal copy. Trigger phrases: "import the CLI", "bring it into my library", "fetch from public library", "I don't have it locally yet".
+
+Mirrored from [skillzbench.com/skills/printing-press-import](https://skillzbench.com/skills/printing-press-import) — Trust Score, benchmarks and install options live there.
