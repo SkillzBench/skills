@@ -64,7 +64,8 @@ process, delete its lock, or start another server to obtain administration.
   and authorization codes and invalidates pending approvals; it retains the
   active client and secret, so machine credentials can obtain new tokens.
   Revocation disables access; deletion removes its registration while audit
-  history remains. Never substitute one for another silently.
+  history remains. Never substitute one for another silently. When a teammate
+  leaves, also preview `gbrain access member handover <member>` on the host.
 
 A failed transport after a mutation was sent can mean **unknown outcome**.
 Inspect the existing client before retrying. Recover a committed secret delivery
@@ -80,7 +81,7 @@ reviews and approves consent. Secret recovery alone establishes neither step.
 The client initiates authorization and owns its verifier. Public PKCE uses
 `token_endpoint_auth_method: none` and has no secret. Confidential PKCE uses the
 client's actual POST/Basic method and a protected secret delivery. An
-`OAuthClientSetup` file is not a machine handoff for `gbrain connect`.
+`OAuthClientSetup` file is not a machine handoff for `gbrain connect`. On `codex` and `claude-code` machine handoffs, pass `--headers-helper` to `gbrain connect ... --install` to write `http_headers_helper` / `headersHelper` backed by `gbrain connect headers-helper` and GBrain's mode-0600 store instead of an inline bearer token.
 
 Verify the connection with an authenticated call from the native harness, such
 as reading `gbrain://capabilities`. For an authorized memory round trip, follow
