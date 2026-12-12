@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/blender-core)](https://skillzbench.com/skills/blender-core)
 
-Foundation for any Blender 5.2+ task an agent drives - running bpy via MCP (live) or headless CLI, context overrides, locale-safe node lookup, enum discovery, 5.x API changes, verification. Use first for any Blender, bpy, .blend or 3D-asset request; routes to the specialized blender-* skills.
+Run bpy in Blender 5.2 LTS or 5.3 through live MCP or a headless CLI. Inspect a .blend, find installed tools, resolve context and API errors, or route a Blender task to a specialist.
 
 Mirrored from [skillzbench.com/skills/blender-core](https://skillzbench.com/skills/blender-core) — Trust Score, benchmarks and install options live there.
