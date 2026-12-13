@@ -1,0 +1,7 @@
+# batch-files
+
+[![SkillzBench](https://skillzbench.com/api/badge/batch-files)](https://skillzbench.com/skills/batch-files)
+
+'Expert-level Windows batch file (.bat/.cmd) skill for writing, debugging, and maintaining CMD scripts. Use when asked to "create a batch file", "write a .bat script", "automate a Windows task", "CMD scripting", "batch automation", "scheduled task script", "Windows shell script", or when working with .bat/.cmd files in the workspace. Covers cmd.exe syntax, environment variables, control flow, string processing, error handling, and integration with system tools.'
+
+Mirrored from [skillzbench.com/skills/batch-files](https://skillzbench.com/skills/batch-files) — Trust Score, benchmarks and install options live there.
