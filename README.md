@@ -504,7 +504,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [edge-pipeline-orchestrator](./skills/edge-pipeline-orchestrator/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-pipeline-orchestrator) |
 | [edge-signal-aggregator](./skills/edge-signal-aggregator/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-signal-aggregator) |
 | [edge-strategy-designer](./skills/edge-strategy-designer/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-strategy-designer) |
-| [edge-strategy-reviewer](./skills/edge-strategy-reviewer/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-strategy-reviewer) |
+| [edge-strategy-reviewer](./skills/edge-strategy-reviewer/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/edge-strategy-reviewer) |
 | [eiirp](./skills/eiirp/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/eiirp) |
 | [email-compliance](./skills/email-compliance/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/email-compliance) |
 | [email-diagnostics](./skills/email-diagnostics/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/email-diagnostics) |
