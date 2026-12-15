@@ -243,7 +243,7 @@ Apply the Evidence Discipline rules above to every claim, including those in int
 - Create hub page linking to all competitor content
 
 ### Schema Markup
-Consider FAQ schema for common questions like "What is the best alternative to [Competitor]?"
+Check the **schema** skill's Google feature-support guidance before adding structured data. Google stopped showing FAQ rich results on May 7, 2026 (see Google's [documentation updates](https://developers.google.com/search/updates)) and states that ["Structured data isn't required for generative AI search"](https://developers.google.com/search/docs/appearance/ai-features). Keep visible Q&A sections for readers, and focus structured data on supported types that match visible page content (such as `Product`, `SoftwareApplication`, `BreadcrumbList`, or `Organization`).
 
 ---
 
@@ -277,5 +277,5 @@ Claims checked per asset, status counts (current / changed / unverifiable / over
 - **programmatic-seo**: For building competitor pages at scale
 - **copywriting**: For writing compelling comparison copy
 - **seo-audit**: For optimizing competitor pages
-- **schema**: For FAQ and comparison schema
+- **schema**: For supported structured data and Google feature-support guidance
 - **sales-enablement**: For battle cards and internal sales collateral, decks, and objection docs
