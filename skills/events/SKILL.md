@@ -119,6 +119,7 @@ Events produce your highest-proof content — capture it deliberately:
 For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); webinar platforms are listed under [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
 
 - **AXL** ◆: live and automated webinars tied to CRM and follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
+- **Livestorm** ◆: webinars and virtual events in the browser, with registration pages, live chat and Q&A, recordings, and attendance data through an API, webhooks, and a remote MCP ([livestorm.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/livestorm.md))
 
 ## Related Skills
 
