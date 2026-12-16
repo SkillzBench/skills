@@ -100,7 +100,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [agent-skill-stack](./skills/agent-skill-stack/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/agent-skill-stack) |
 | [agent-sort](./skills/agent-sort/SKILL.md) | agents-meta | MIT | +0.00pp | [page](https://skillzbench.com/skills/agent-sort) |
 | [agent-sparc-coordinator](./skills/agent-sparc-coordinator/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/agent-sparc-coordinator) |
-| [agent-supply-chain](./skills/agent-supply-chain/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/agent-supply-chain) |
+| [agent-supply-chain](./skills/agent-supply-chain/SKILL.md) | security | MIT | +0.00pp | [page](https://skillzbench.com/skills/agent-supply-chain) |
 | [agenttrace-session-audit](./skills/agenttrace-session-audit/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/agenttrace-session-audit) |
 | [agentwhy-session-audit](./skills/agentwhy-session-audit/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/agentwhy-session-audit) |
 | [ag-ui-a2ui-integration](./skills/ag-ui-a2ui-integration/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/ag-ui-a2ui-integration) |
@@ -1139,6 +1139,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [ui-live-artifact](./skills/ui-live-artifact/SKILL.md) | web-design-frontend | MIT | -12.50pp | [page](https://skillzbench.com/skills/ui-live-artifact) |
 | [ui-taste](./skills/ui-taste/SKILL.md) | web-design-frontend | MIT | +25.00pp | [page](https://skillzbench.com/skills/ui-taste) |
 | [ui-ux-pro-max](./skills/ui-ux-pro-max/SKILL.md) | web-design-frontend | LicenseRef-AIQ-Labs-Seed | — | [page](https://skillzbench.com/skills/ui-ux-pro-max) |
+| [understand-1bc37f](./skills/understand-1bc37f/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/understand-1bc37f) |
 | [understand-chat](./skills/understand-chat/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/understand-chat) |
 | [understand-dashboard](./skills/understand-dashboard/SKILL.md) | coding-testing | MIT | +12.50pp | [page](https://skillzbench.com/skills/understand-dashboard) |
 | [understand-diff](./skills/understand-diff/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/understand-diff) |
