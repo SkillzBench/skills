@@ -273,7 +273,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [breakdown-plan](./skills/breakdown-plan/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/breakdown-plan) |
 | [breakdown-test](./skills/breakdown-test/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/breakdown-test) |
 | [breakout-trade-planner](./skills/breakout-trade-planner/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/breakout-trade-planner) |
-| [break-ui](./skills/break-ui/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/break-ui) |
+| [break-ui](./skills/break-ui/SKILL.md) | web-design-frontend | MIT | -25.00pp | [page](https://skillzbench.com/skills/break-ui) |
 | [brevo-automation](./skills/brevo-automation/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/brevo-automation) |
 | [briefing](./skills/briefing/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/briefing) |
 | [browser-testing-with-devtools](./skills/browser-testing-with-devtools/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/browser-testing-with-devtools) |
@@ -696,7 +696,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [image-to-code](./skills/image-to-code/SKILL.md) | web-design-frontend | MIT | -12.50pp | [page](https://skillzbench.com/skills/image-to-code) |
 | [impeccable-ff9f21](./skills/impeccable-ff9f21/SKILL.md) | web-design-frontend | MIT | +25.00pp | [page](https://skillzbench.com/skills/impeccable-ff9f21) |
 | [improve](./skills/improve/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/improve) |
-| [improve-animations](./skills/improve-animations/SKILL.md) | web-design-frontend | MIT | +12.50pp | [page](https://skillzbench.com/skills/improve-animations) |
+| [improve-animations](./skills/improve-animations/SKILL.md) | web-design-frontend | MIT | -12.50pp | [page](https://skillzbench.com/skills/improve-animations) |
 | [improve-business](./skills/improve-business/SKILL.md) | productivity-automation | MIT | +0.00pp | [page](https://skillzbench.com/skills/improve-business) |
 | [improve-codebase-architecture](./skills/improve-codebase-architecture/SKILL.md) | coding-testing | MIT | +12.50pp | [page](https://skillzbench.com/skills/improve-codebase-architecture) |
 | [improve-code-quality](./skills/improve-code-quality/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/improve-code-quality) |
@@ -1023,7 +1023,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [sessions](./skills/sessions/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/sessions) |
 | [setup-code-maintenance-bot](./skills/setup-code-maintenance-bot/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/setup-code-maintenance-bot) |
 | [setup-environment](./skills/setup-environment/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/setup-environment) |
-| [setup-matt-pocock-skills](./skills/setup-matt-pocock-skills/SKILL.md) | coding-testing | MIT | -4.17pp | [page](https://skillzbench.com/skills/setup-matt-pocock-skills) |
+| [setup-matt-pocock-skills](./skills/setup-matt-pocock-skills/SKILL.md) | coding-testing | MIT | +12.50pp | [page](https://skillzbench.com/skills/setup-matt-pocock-skills) |
 | [setup-pre-commit](./skills/setup-pre-commit/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/setup-pre-commit) |
 | [setup-ts-deep-modules](./skills/setup-ts-deep-modules/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/setup-ts-deep-modules) |
 | [setup-wizard-generator](./skills/setup-wizard-generator/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/setup-wizard-generator) |
@@ -1143,7 +1143,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [understand-chat](./skills/understand-chat/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/understand-chat) |
 | [understand-dashboard](./skills/understand-dashboard/SKILL.md) | coding-testing | MIT | +12.50pp | [page](https://skillzbench.com/skills/understand-dashboard) |
 | [understand-diff](./skills/understand-diff/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/understand-diff) |
-| [understand-domain](./skills/understand-domain/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/understand-domain) |
+| [understand-domain](./skills/understand-domain/SKILL.md) | research-analysis | MIT | +25.00pp | [page](https://skillzbench.com/skills/understand-domain) |
 | [understand-explain](./skills/understand-explain/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/understand-explain) |
 | [understand-figma](./skills/understand-figma/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/understand-figma) |
 | [understand-onboard](./skills/understand-onboard/SKILL.md) | productivity-automation | MIT | +0.00pp | [page](https://skillzbench.com/skills/understand-onboard) |
