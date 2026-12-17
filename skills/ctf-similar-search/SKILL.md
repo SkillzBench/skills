@@ -6,8 +6,10 @@ Search for similar CTF challenge writeups using Tavily API.
 ## Prerequisites
 
 ```bash
-pip install requests tavily
+pip install requests
 ```
+
+`search.py` calls the Tavily REST API with `requests`, so no Tavily SDK is needed. The PyPI name `tavily` is not Tavily's SDK (that is `tavily-python`); do not install it.
 
 Set your Tavily API key (from https://tavily.com) before running:
 
