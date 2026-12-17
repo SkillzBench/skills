@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/eval-harness)](https://skillzbench.com/skills/eval-harness)
 
-Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles. Use when a Claude Code workflow needs a formal eval before it is trusted or changed.
+Define and run capability and regression evaluations for Codex tasks. Use when specifying success criteria, measuring reliability, or comparing baseline and candidate behavior.
 
 Mirrored from [skillzbench.com/skills/eval-harness](https://skillzbench.com/skills/eval-harness) — Trust Score, benchmarks and install options live there.
