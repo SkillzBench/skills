@@ -1084,10 +1084,10 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [stanley-druckenmiller-investment](./skills/stanley-druckenmiller-investment/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/stanley-druckenmiller-investment) |
 | [start-learning](./skills/start-learning/SKILL.md) | education-learning | MIT | -22.50pp | [page](https://skillzbench.com/skills/start-learning) |
 | [stitch-design-taste](./skills/stitch-design-taste/SKILL.md) | web-design-frontend | MIT | +12.50pp | [page](https://skillzbench.com/skills/stitch-design-taste) |
-| [stockbee-20pct-study](./skills/stockbee-20pct-study/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/stockbee-20pct-study) |
+| [stockbee-20pct-study](./skills/stockbee-20pct-study/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/stockbee-20pct-study) |
 | [stockbee-episodic-pivot-analyzer](./skills/stockbee-episodic-pivot-analyzer/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/stockbee-episodic-pivot-analyzer) |
-| [stockbee-exhaustion-hammer-screener](./skills/stockbee-exhaustion-hammer-screener/SKILL.md) | research-analysis | MIT | -12.50pp | [page](https://skillzbench.com/skills/stockbee-exhaustion-hammer-screener) |
-| [stockbee-momentum-burst-screener](./skills/stockbee-momentum-burst-screener/SKILL.md) | research-analysis | MIT | -12.50pp | [page](https://skillzbench.com/skills/stockbee-momentum-burst-screener) |
+| [stockbee-exhaustion-hammer-screener](./skills/stockbee-exhaustion-hammer-screener/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/stockbee-exhaustion-hammer-screener) |
+| [stockbee-momentum-burst-screener](./skills/stockbee-momentum-burst-screener/SKILL.md) | research-analysis | MIT | -25.00pp | [page](https://skillzbench.com/skills/stockbee-momentum-burst-screener) |
 | [stockbee-setup-fluency-trainer](./skills/stockbee-setup-fluency-trainer/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/stockbee-setup-fluency-trainer) |
 | [strategic-compact](./skills/strategic-compact/SKILL.md) | productivity-automation | MIT | +7.50pp | [page](https://skillzbench.com/skills/strategic-compact) |
 | [strategic-reading](./skills/strategic-reading/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/strategic-reading) |
@@ -1190,7 +1190,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [webhook-processing](./skills/webhook-processing/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/webhook-processing) |
 | [web-to-app-funnel](./skills/web-to-app-funnel/SKILL.md) | marketing-seo | MIT | +2.08pp | [page](https://skillzbench.com/skills/web-to-app-funnel) |
 | [web-video-presentation](./skills/web-video-presentation/SKILL.md) | video-motion | MIT | — | [page](https://skillzbench.com/skills/web-video-presentation) |
-| [wizard](./skills/wizard/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/wizard) |
+| [wizard](./skills/wizard/SKILL.md) | devops-cloud | MIT | -11.11pp | [page](https://skillzbench.com/skills/wizard) |
 | [wobbling-ty-constraint-order](./skills/wobbling-ty-constraint-order/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/wobbling-ty-constraint-order) |
 | [word-analysis](./skills/word-analysis/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/word-analysis) |
 | [workflow-debugging](./skills/workflow-debugging/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/workflow-debugging) |
