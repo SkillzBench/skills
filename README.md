@@ -431,7 +431,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [database-scout](./skills/database-scout/SKILL.md) | data-analysis | MIT | — | [page](https://skillzbench.com/skills/database-scout) |
 | [datalad](./skills/datalad/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/datalad) |
 | [data-loss-gate](./skills/data-loss-gate/SKILL.md) | agents-meta | MIT | +25.00pp | [page](https://skillzbench.com/skills/data-loss-gate) |
-| [data-quality-checker](./skills/data-quality-checker/SKILL.md) | spreadsheets-data | MIT | +12.50pp | [page](https://skillzbench.com/skills/data-quality-checker) |
+| [data-quality-checker](./skills/data-quality-checker/SKILL.md) | spreadsheets-data | MIT | +28.57pp | [page](https://skillzbench.com/skills/data-quality-checker) |
 | [data-research](./skills/data-research/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/data-research) |
 | [dataset-quality-audit](./skills/dataset-quality-audit/SKILL.md) | spreadsheets-data | MIT | — | [page](https://skillzbench.com/skills/dataset-quality-audit) |
 | [data-viz-renderer](./skills/data-viz-renderer/SKILL.md) | data-analysis | MIT | — | [page](https://skillzbench.com/skills/data-viz-renderer) |
@@ -887,7 +887,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [ponytail-review-1b46c5](./skills/ponytail-review-1b46c5/SKILL.md) | coding-testing | MIT | -22.50pp | [page](https://skillzbench.com/skills/ponytail-review-1b46c5) |
 | [popups](./skills/popups/SKILL.md) | marketing-seo | MIT | -25.00pp | [page](https://skillzbench.com/skills/popups) |
 | [portfolio-case-study-writer](./skills/portfolio-case-study-writer/SKILL.md) | writing-content | MIT | -12.50pp | [page](https://skillzbench.com/skills/portfolio-case-study-writer) |
-| [position-sizer](./skills/position-sizer/SKILL.md) | spreadsheets-data | MIT | +0.00pp | [page](https://skillzbench.com/skills/position-sizer) |
+| [position-sizer](./skills/position-sizer/SKILL.md) | spreadsheets-data | MIT | +12.50pp | [page](https://skillzbench.com/skills/position-sizer) |
 | [postgres-adopt](./skills/postgres-adopt/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/postgres-adopt) |
 | [postmortem](./skills/postmortem/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/postmortem) |
 | [ppt](./skills/ppt/SKILL.md) | presentations-slides | MIT | +12.50pp | [page](https://skillzbench.com/skills/ppt) |
@@ -1119,7 +1119,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [test-driven-development](./skills/test-driven-development/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/test-driven-development) |
 | [test-driven-development-d9125f](./skills/test-driven-development-d9125f/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/test-driven-development-d9125f) |
 | [thread-management](./skills/thread-management/SKILL.md) | email-communication | MIT | +12.50pp | [page](https://skillzbench.com/skills/thread-management) |
-| [time-skill](./skills/time-skill/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/time-skill) |
+| [time-skill](./skills/time-skill/SKILL.md) | productivity-automation | MIT | +0.00pp | [page](https://skillzbench.com/skills/time-skill) |
 | [tldraw-offline](./skills/tldraw-offline/SKILL.md) | web-design-frontend | MIT | — | [page](https://skillzbench.com/skills/tldraw-offline) |
 | [to-questionnaire](./skills/to-questionnaire/SKILL.md) | writing-content | MIT | -16.67pp | [page](https://skillzbench.com/skills/to-questionnaire) |
 | [torque](./skills/torque/SKILL.md) | coding-testing | MIT | +0.00pp | [page](https://skillzbench.com/skills/torque) |
