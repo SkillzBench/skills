@@ -204,7 +204,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [azure-text-to-speech](./skills/azure-text-to-speech/SKILL.md) | audio-music | MIT | — | [page](https://skillzbench.com/skills/azure-text-to-speech) |
 | [backend-patterns](./skills/backend-patterns/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/backend-patterns) |
 | [backend-to-frontend-handoff-docs](./skills/backend-to-frontend-handoff-docs/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/backend-to-frontend-handoff-docs) |
-| [backtest-expert](./skills/backtest-expert/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/backtest-expert) |
+| [backtest-expert](./skills/backtest-expert/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/backtest-expert) |
 | [bamboohr-automation](./skills/bamboohr-automation/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/bamboohr-automation) |
 | [baoyu-article-illustrator](./skills/baoyu-article-illustrator/SKILL.md) | images-graphics | MIT | — | [page](https://skillzbench.com/skills/baoyu-article-illustrator) |
 | [baoyu-comic](./skills/baoyu-comic/SKILL.md) | images-graphics | MIT | -20.00pp | [page](https://skillzbench.com/skills/baoyu-comic) |
@@ -506,7 +506,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [edge-pipeline-orchestrator](./skills/edge-pipeline-orchestrator/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-pipeline-orchestrator) |
 | [edge-signal-aggregator](./skills/edge-signal-aggregator/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-signal-aggregator) |
 | [edge-strategy-designer](./skills/edge-strategy-designer/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/edge-strategy-designer) |
-| [edge-strategy-reviewer](./skills/edge-strategy-reviewer/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/edge-strategy-reviewer) |
+| [edge-strategy-reviewer](./skills/edge-strategy-reviewer/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/edge-strategy-reviewer) |
 | [eiirp](./skills/eiirp/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/eiirp) |
 | [email-compliance](./skills/email-compliance/SKILL.md) | security | MIT | — | [page](https://skillzbench.com/skills/email-compliance) |
 | [email-diagnostics](./skills/email-diagnostics/SKILL.md) | marketing-seo | MIT | — | [page](https://skillzbench.com/skills/email-diagnostics) |
