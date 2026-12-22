@@ -1,0 +1,7 @@
+# optimize-web-animations
+
+[![SkillzBench](https://skillzbench.com/api/badge/optimize-web-animations)](https://skillzbench.com/skills/optimize-web-animations)
+
+Profile, audit, and optimize frontend page performance with emphasis on animation work, memory-leak risks, long-session slowdowns, CSS animations, canvas/WebGL requestAnimationFrame loops, marquees, skeletons, GSAP/Three/Matter effects, timers, listeners, and observers. Use when the user asks to make animations performant, pause offscreen animations, look for memory leaks, profile pages that slow the computer over time, fix janky scrolling, reduce CPU/GPU use, or repeat the "only play in view" optimization on React/Vite/Next/frontend pages using Codex Browser.
+
+Mirrored from [skillzbench.com/skills/optimize-web-animations](https://skillzbench.com/skills/optimize-web-animations) — Trust Score, benchmarks and install options live there.
