@@ -1,0 +1,7 @@
+# audit-reference-originality
+
+[![SkillzBench](https://skillzbench.com/api/badge/audit-reference-originality)](https://skillzbench.com/skills/audit-reference-originality)
+
+Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers, images, assets, videos, layouts, motion, or code; raise evidence-backed red flags; distinguish common visual grammar from distinctive copying; and propose concrete fixes without making unsupported legal claims.
+
+Mirrored from [skillzbench.com/skills/audit-reference-originality](https://skillzbench.com/skills/audit-reference-originality) — Trust Score, benchmarks and install options live there.
