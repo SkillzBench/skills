@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/pragmatic-programmer)](https://skillzbench.com/skills/pragmatic-programmer)
 
-'Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions "best practices", "pragmatic approach", "broken windows", "tracer bullet", "software craftsmanship", "avoid technical debt", "code ownership", or "how do I become a better developer". Also trigger when evaluating build-vs-buy decisions, designing estimation approaches, or choosing between reversible and irreversible architectural decisions. Covers estimation, domain languages, and reversibility. For code-level quality, see clean-code. For refactoring techniques, see refactoring-patterns.'
+'Engineering judgment calls: estimating work with ranges, building a thin end-to-end slice first, keeping vendor and database choices reversible. Use for "how long will this take", "are we locked in", or "where do we start". For readability of existing code, see clean-code.'
 
 Mirrored from [skillzbench.com/skills/pragmatic-programmer](https://skillzbench.com/skills/pragmatic-programmer) — Trust Score, benchmarks and install options live there.
