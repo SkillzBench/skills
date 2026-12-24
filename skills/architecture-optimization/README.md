@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/architecture-optimization)](https://skillzbench.com/skills/architecture-optimization)
 
-'Make a working app faster and untangle its structure, with measurements before and after each change. Use when an API or its queries are slow, the site falls over at peak load, or pages time out as data grows. For code people are afraid to change at all, use remove-technical-debt.'
+'Load before you speed up a slow API or query, untangle a working app''s code, or review a fix for heavy load, even when the user supplies all the facts. Use for "the site falls over at peak load" or "pages time out as data grows". Code nobody dares change: remove-technical-debt.'
 
 Mirrored from [skillzbench.com/skills/architecture-optimization](https://skillzbench.com/skills/architecture-optimization) — Trust Score, benchmarks and install options live there.
