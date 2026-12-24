@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/create-app)](https://skillzbench.com/skills/create-app)
 
-'Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design, clean-code, pragmatic-programmer, system-design, ios-hig-design, 37signals-way, software-design-philosophy - asking the user questions at every decision point and recording results in the project docs/ folder (PRODUCT.md, ARCHITECTURE.md, EXPERIMENTS.md, CREATE-APP-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new app, validate an idea before writing code, architect an MVP that will not need a rewrite, or says ''help me build my app the right way''. App already exists: use improve-app or grow-app. Business idea not yet validated: run create-business first. Marketing site only: use create-website. Architecture-only question: design-code-architecture. For one framework in isolation, invoke that skill directly.'
+'Take an app idea to a first release, step by step: test demand before coding, then plan the structure, scope and launch. Use for ''I have an app idea'', ''help me build my app the right way'', planning an MVP, or starting a new app from scratch. App already live but clumsy: improve-app.'
 
 Mirrored from [skillzbench.com/skills/create-app](https://skillzbench.com/skills/create-app) — Trust Score, benchmarks and install options live there.
