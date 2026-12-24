@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/contagious)](https://skillzbench.com/skills/contagious)
 
-'Make a product, feature, or campaign spread by word of mouth. Use for ''how do we go viral'', ''nobody is sharing it'', ''make this shareable'', referral or invite programs, and share cards. If people hear the message but forget it, use made-to-stick.'
+'Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for "how do we go viral" or "nobody is sharing it". Message heard but forgotten: made-to-stick.'
 
 Mirrored from [skillzbench.com/skills/contagious](https://skillzbench.com/skills/contagious) — Trust Score, benchmarks and install options live there.
