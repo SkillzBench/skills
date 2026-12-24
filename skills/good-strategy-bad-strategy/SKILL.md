@@ -17,6 +17,8 @@ A framework for creating and auditing strategy, distilled from Richard Rumelt's 
 - **3-4 (2-3 pass):** Mostly goals, targets, and vision statements; no diagnosis; fluff in key passages; nothing ruled out
 - **0-2 (0-1 pass):** Pure bad strategy — buzzword fluff, dog's-dinner objective lists, denial of the real challenge
 
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
+
 ## Framework
 
 ### 1. The Kernel of Good Strategy
