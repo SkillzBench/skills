@@ -9,13 +9,15 @@ A field manual for changing code that has no tests, distilled from Michael C. Fe
 
 ## Scoring
 
-**Goal: 10/10.** Rate changes to untested code 0-10 against the principles below. Report the current score and the specific steps needed to reach 10/10.
+**Goal: 10/10.** Score a change by how many of the eight [Quick Diagnostic](#quick-diagnostic) rows pass: `score = round(passed / 8 × 10)`. Report the score, the failed rows, and the specific steps needed to reach 10/10. Bands:
 
 - **9-10:** Change points covered by characterization tests before any edit; behavior changes and refactoring shipped as separate verified steps; dependencies broken with the least invasive technique
 - **7-8:** Tests at most change points, but occasional mixed refactor-plus-behavior commits or heavier dependency surgery than needed
 - **5-6:** Some characterization tests, yet key paths still changed on faith; sprouted code accumulating with no payback plan
 - **3-4:** Edit-and-pray with manual verification; tests written after the change, asserting whatever the new code happens to do
 - **0-2:** Untested edits straight into tangled code, refactoring and behavior change mixed in one commit, rewrite proposed instead of tests
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## Framework
 
@@ -131,7 +133,7 @@ See [references/characterization-tests.md](references/characterization-tests.md)
 | Context | Application | Example |
 |---------|-------------|---------|
 | Constructor opens a DB connection | Parameterize Constructor | `def __init__(self, conn=None): self.conn = conn or connect()` |
-| Static `Billing.charge()` called everywhere | Introduce Instance Delegator | Instance `charge()` delegates to the static; tests override it |
+| Static `Billing.charge()` called everywhere | Introduce Instance Delegator | Instance `chargeInstance()` delegates to the static; tests override it |
 | 900-line method hoarding locals | Break Out Method Object | `new RateCalculation(order, rates).run()` — locals become fields |
 
 See [references/dependency-breaking.md](references/dependency-breaking.md) when a specific blocker stops instantiation or sensing — before/after code for each technique plus a decision table mapping blockers to the right move.
