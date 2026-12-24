@@ -9,12 +9,13 @@ A systems-level approach to software craftsmanship from Hunt & Thomas' "The Prag
 
 ## Scoring
 
-**Goal: 10/10.** Score against the seven Quick Diagnostic rows: award ~1.4 points per row answered "yes" (7 yes = 10). Then band the result:
-- **9-10**: every principle holds -- DRY knowledge, orthogonal layers, a working tracer slice, contracts at boundaries, no broken windows, reversible vendor/DB choices, ranged estimates.
-- **5-6**: 1-2 violations that cost real change-effort (e.g. business logic coupled to the DB, single-point estimates).
+**Goal: 10/10.** Score against the eight Quick Diagnostic rows: `score = round(yes / 8 × 10)`. Leave out rows the material can't show (estimates or learning habits when you only have code) and divide by the rows left. Then band the result:
+- **9-10**: every principle holds, or one row has a small gap -- DRY knowledge, orthogonal layers, a working tracer slice, contracts at boundaries, no broken windows, reversible vendor/DB choices, ranged estimates.
+- **7-8**: a couple of contained violations; most changes stay local.
+- **4-6**: several violations that cost real change-effort (e.g. business logic coupled to the DB, single-point estimates).
 - **<=3**: pervasive duplication, global state, or accumulated broken windows -- entropy is winning.
 
-Always state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10.
+When the user asked for a score, a rating or an audit, state the score, name the failing diagnostic rows, and give the specific fix from the Action column to reach 10/10, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Seven Meta-Principles
 
@@ -201,8 +202,9 @@ See: [references/estimation-portfolio.md](references/estimation-portfolio.md) wh
 | Can I change the database without touching business logic? | Orthogonality violation | Introduce repository/adapter pattern |
 | Do I have an end-to-end slice working? | Missing tracer bullet | Build one vertical slice before expanding |
 | Is every business rule defined in exactly one place? | DRY violation | Identify the authoritative source; remove duplicates |
-| Would a new developer call this codebase "clean"? | Broken windows present | Schedule a dedicated cleanup sprint |
+| Would a new developer call this codebase "clean"? | Broken windows present | Fix one window in every PR; board up the rest with tracked tickets |
 | Do my estimates include ranges and confidence levels? | Estimation problem | Switch to PERT or range-based estimates |
+| Do module boundaries check their inputs and fail loudly? | Missing contracts | Add precondition checks at the boundary; raise, don't repair |
 | Can I roll back this deployment in under 5 minutes? | Reversibility gap | Add feature flags and blue-green deploys |
 | Am I learning something new every week? | Knowledge portfolio stagnant | Schedule weekly learning time and track it |
 
