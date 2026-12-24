@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/lean-ux)](https://skillzbench.com/skills/lean-ux)
 
-'Turn a design idea into a testable bet and the cheapest experiment to settle it. Use when a team argues about designs without evidence, writes specs nobody reads, wants to sketch together, or must fit user research into sprints. To test a business idea or scope an MVP, see lean-startup.'
+'Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for "we keep arguing about designs", "nobody reads our specs". Business idea or MVP: lean-startup.'
 
 Mirrored from [skillzbench.com/skills/lean-ux](https://skillzbench.com/skills/lean-ux) — Trust Score, benchmarks and install options live there.
