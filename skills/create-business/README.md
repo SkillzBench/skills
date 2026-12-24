@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/create-business)](https://skillzbench.com/skills/create-business)
 
-'Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy, obviously-awesome, hundred-million-offers, monetizing-innovation, crossing-the-chasm - asking the user questions at every decision point and recording results in the project docs/ folder (CUSTOMER.md, POSITIONING.md, OFFER.md, CREATE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to start a new business, validate a startup idea, find product-market fit before building, or says ''I have an idea for a company''. Do not use once the business has paying customers: use grow-business to add revenue and customers, or improve-business to fix strategy and operations. For building the product itself use create-app or create-website. For one framework in isolation, invoke that skill directly.'
+'Turn a business idea into a validated plan, step by step: who it is for, whether they will pay, the offer, the price and the first market. Use for ''I have an idea for a company'', validating a startup idea, or starting up with no customers yet. Already have paying customers: grow-business.'
 
 Mirrored from [skillzbench.com/skills/create-business](https://skillzbench.com/skills/create-business) — Trust Score, benchmarks and install options live there.
