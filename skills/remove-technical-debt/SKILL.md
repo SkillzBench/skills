@@ -189,7 +189,7 @@ Exit checklist — every box tied to an artifact:
 - [ ] Changed modules have characterization tests that run green (TESTING.md Safety Net Map complete for the paths you touched).
 - [ ] Every outbound call has a timeout and critical dependencies have circuit breakers and bulkheads (RELIABILITY.md Integration-Point Audit clear).
 - [ ] The Dependency Rule holds for reworked modules — business logic imports no framework or ORM (ARCHITECTURE.md Layer Map, violations closed).
-- [ ] The monolith has a current context map and at least one clean context behind an anti-corruption layer (ARCHITECTURE.md Bounded Contexts & Context Map).
+- [ ] The monolith has a current context map and a first target context with its anti-corruption layer defined (ARCHITECTURE.md Bounded Contexts & Context Map); `n/a` when Phase 8 was skipped.
 - [ ] No untracked hacks remain; the debt budget and broken-windows policy are written down (TECH-DEBT.md Debt Budget & Broken-Windows Policy).
 
-Close the tracker: every phase `done` or `skipped: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the starting point was a younger prototype and you want the production-readiness variant of this journey, continue with the `improve-code-quality` skill; when code health is restored and the product experience is next, continue with the `improve-app` skill.
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the starting point was a younger prototype and you want the production-readiness variant of this journey, continue with the `improve-code-quality` skill; when code health is restored and the product experience is next, continue with the `improve-app` skill.
