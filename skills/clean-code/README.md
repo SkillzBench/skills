@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/clean-code)](https://skillzbench.com/skills/clean-code)
 
-'Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions "clean up this code", "this function is too long", "code smells", "naming conventions", "boy scout rule", "single responsibility", or "unit test quality". Also trigger when reviewing a pull request for readability, untangling a messy function, debating comment styles, or improving error-handling patterns. Covers SRP, comment discipline, formatting, and unit testing. For refactoring techniques, see refactoring-patterns. For architecture and dependency rules, see clean-architecture.'
+'Review or tidy code for readability: names, function size, comments, error handling, tests. Use for "clean up this code", "tidy this function", "make these tests readable", "better names", or reviewing a pull request. For step-by-step restructuring of tested code, see refactoring-patterns.'
 
 Mirrored from [skillzbench.com/skills/clean-code](https://skillzbench.com/skills/clean-code) — Trust Score, benchmarks and install options live there.
