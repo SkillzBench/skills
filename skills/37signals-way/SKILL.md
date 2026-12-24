@@ -9,13 +9,15 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 
 ## Scoring
 
-**Goal: 10/10.** Rate product plans, feature scopes, and team processes 0-10 against these principles. Report the current score and the specific changes needed to reach 10/10.
+**Goal: 10/10.** Run product plans, feature scopes, and team processes through the 8-row [Quick Diagnostic](#quick-diagnostic): `score = round(rows passed / 8 × 10)`; a row the input leaves open counts as not passed, and a row that does not apply is left out (divide by the rows that do). Report the score, the failed rows, and the change that would pass each one. The bands describe the typical picture:
 
 - **9-10:** Fixed-time cycles, shaped pitches, small teams, no backlog, opinionated defaults, clear copy
 - **7-8:** Mostly shaped work and small teams, but some scope creep or process overhead
 - **5-6:** Some shaping happens, but backlogs persist, teams are too large, or preferences replace decisions
 - **3-4:** Heavy process (standups, sprints, story points) with occasional simplicity efforts
 - **0-2:** Feature factory: long-term roadmaps, large teams, estimation rituals, no shaping
+
+When the user asked for a score, a rating or an audit, give the score and say in plain words what failed. For any other request, use the score to check your own work and leave it out of the reply.
 
 ### 1. Build Less, Underdo the Competition
 
@@ -35,7 +37,7 @@ A system for building profitable software without bloat, bureaucracy, or burnout
 | Context | Application | Example |
 |---------|-------------|---------|
 | **Feature prioritization** | Default answer is no | Reporting dashboard requested → ship CSV export covering 90% of use cases |
-| **MVP scoping** | Cut until it hurts, then cut more | Drop user accounts for v1; use email magic links |
+| **MVP scoping** | Cut until it hurts, then cut more | Drop passwords for v1; sign in with email magic links |
 | **Competitive strategy** | Underdo, don't outdo | Competitor has 50 integrations; ship 3 that work flawlessly |
 
 See [references/build-less.md](references/build-less.md) when deciding what to cut — curation tactics, the constraints-as-feature argument, and worked scope-cut examples.
@@ -147,7 +149,7 @@ See [references/opinionated-software.md](references/opinionated-software.md) whe
 | Maintaining a backlog | Grows forever; false progress; diluted focus | Abolish it; bet on shaped pitches each cycle |
 | Estimating instead of setting appetite | Estimates grow to fill time and invite negotiation | Ask "how much time is this problem worth?" |
 | Pixel-perfect mockups before shaping | Too concrete too early; invites bikeshedding | Breadboards and fat marker sketches first |
-| Extending a six-week cycle | Zombie projects teach teams deadlines are fake | Circuit breaker: not done means not shipped |
+| Extending a six-week cycle | Zombie projects teach teams deadlines are fake | Circuit breaker: not done means not shipped. Rare exception: only must-haves remain and none has an open question; finish those in cool-down |
 | Adding preferences instead of deciding | Complexity for all users to serve a few | Pick the best default and ship it |
 | Daily standups and status meetings | Interrupt maker flow; reporting overhead | Hill charts for visibility; async updates |
 | Saying yes to good feature requests | Good features still add non-essential complexity | Default to no; bet only on what matters this cycle |
