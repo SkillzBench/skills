@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/clean-architecture)](https://skillzbench.com/skills/clean-architecture)
 
-'Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions "architecture layers", "dependency rule", "ports and adapters (hexagonal)", "onion architecture", "screaming architecture", "where should business logic go", "decouple from the database", "swap the framework without a rewrite", or "keep business rules independent". Also trigger when deciding which layer code belongs in, isolating core logic from infrastructure, defining module boundaries, or debating whether the framework should call your code or the reverse. Covers component principles, boundaries, and SOLID. For code-level quality, see clean-code. For domain modeling, see domain-driven-design.'
+'Decide where logic belongs in the code, so business rules don''t depend on the framework or database. Use for ''where should this logic go'', fat controllers, untestable code tied to the ORM, folder structure, or switching frameworks. Modeling the business itself: domain-driven-design.'
 
 Mirrored from [skillzbench.com/skills/clean-architecture](https://skillzbench.com/skills/clean-architecture) — Trust Score, benchmarks and install options live there.
