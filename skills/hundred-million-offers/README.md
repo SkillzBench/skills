@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/hundred-million-offers)](https://skillzbench.com/skills/hundred-million-offers)
 
-'Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions "grand slam offer", "make my offer more compelling", "what bonuses should I add", "guarantee strategy", "offer naming", or "people say its too expensive". Also trigger when packaging a product for higher perceived value, justifying premium pricing instead of discounting, designing a money-back guarantee, or structuring tiers to maximize conversions. Covers the MAGIC naming formula and starving-crowd targeting. For product positioning, see obviously-awesome. For outbound sales, see predictable-revenue.'
+'Build an offer people want to say yes to. Use for ''it''s too expensive'', bonuses, money-back guarantees, package names, deadlines, or when a good product isn''t selling. To decide what price to charge, use monetizing-innovation.'
 
 Mirrored from [skillzbench.com/skills/hundred-million-offers](https://skillzbench.com/skills/hundred-million-offers) — Trust Score, benchmarks and install options live there.
