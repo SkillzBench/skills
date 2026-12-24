@@ -9,7 +9,7 @@ Foundational design principles for creating products that are intuitive, discove
 
 ## Scoring
 
-**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **5-6** = one gulf or error path is broken; **<=3** = users must consult a manual or routinely blame themselves. Report the current score and the diagnostic rows failing it.
+**Goal: 10/10.** Score 2 points per satisfied row of the Quick Diagnostic (5 rows = discoverability, evaluation, error recovery, mapping, constraints). Bands: **9-10** = users act without instructions, understand every outcome, and recover from any error; **7-8** = one row fails but users still finish without help; **5-6** = two rows fail, so a gulf or error path is broken; **<=4** = users must consult a manual or routinely blame themselves. When the user asked for a score, a rating or an audit, report the current score and the diagnostic rows failing it, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The Two Gulfs
 
@@ -136,7 +136,7 @@ See: [references/mappings.md](references/mappings.md) for mapping analysis exerc
 | Constraint | Implementation | Example |
 |------------|---------------|---------|
 | **Input validation** | Restrict what can be entered | Date picker vs. free text |
-| **Disabled states** | Gray out unavailable options | "Submit" disabled until form valid |
+| **Disabled states** | Gray out unavailable options | Past dates grayed out in a date picker (keep a form's Submit enabled; on press, name what is missing) |
 | **Forced sequence + undo** | Steps in order; allow reversal | Wizard with locked steps; Gmail "Undo send" |
 
 **Design rule:** Every constraint you add is one less error the user can make — make wrong actions impossible rather than punishing them.
@@ -283,4 +283,4 @@ For the complete framework:
 
 ## About the Author
 
-**Don Norman, PhD** is co-founder of the Nielsen Norman Group, director of The Design Lab at UC San Diego, and a former VP of Advanced Technology at Apple, where he coined the term "user experience." *The Design of Everyday Things* (1988, revised 2013) is widely considered the most influential design book ever written and is required reading in design programs worldwide.
+**Don Norman, PhD** is co-founder of the Nielsen Norman Group, founding director (retired) of The Design Lab at UC San Diego, and a former VP of Advanced Technology at Apple, where he coined the term "user experience." *The Design of Everyday Things* (1988, revised 2013) is widely considered the most influential design book ever written and is required reading in design programs worldwide.
