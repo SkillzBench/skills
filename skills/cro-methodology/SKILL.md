@@ -9,13 +9,13 @@ Scientific, customer-centric approach to conversion rate optimization based on t
 
 ## Scoring
 
-**Goal: 10/10.** Score any landing page, funnel, or conversion flow against the seven Quick Diagnostic rows below: award ~1.4 points per row answered "yes" (7 rows = 9.8, capped at 10). Bands: **9-10** = single clear action, research-grounded O/CO table, value prop legible in 5 seconds, proof at every friction point, funnel mapped, path free of UX blockers; **5-6** = guessed objections, generic best-practices copy, proof buried in FAQs; **<=3** = competing CTAs, no funnel map, claims with no proof. Report the current score and the specific diagnostic rows failing.
+**Goal: 10/10.** Score any landing page, funnel, or conversion flow against the seven Quick Diagnostic rows below: `score = round(rows answered "yes" / 7 × 10)`. Bands: **9-10** = at most one row fails: single clear action, research-grounded O/CO table, value prop legible in 5 seconds, proof at every friction point, funnel mapped, path free of UX blockers; **7-8** = two rows fail; **4-6** = three or four fail: guessed objections, generic best-practices copy, proof buried in FAQs; **<=3** = competing CTAs, no funnel map, claims with no proof. When the user asked for a score, a rating or an audit, report the current score and the specific diagnostic rows failing, in plain words. For any other request, use the score to check your own work and leave it out of the reply.
 
 ## The CRO Frameworks
 
 ### 1. The CRO Process
 
-**Core concept:** A systematic 9-step process moving from defining success metrics through research and experimentation to scaling wins across the business.
+**Core concept:** A systematic 9-step process moving from defining success metrics through research and experimentation to scaling wins across the business: (1) set the rules of the game (goal, metric, timescale), (2) understand and tune traffic sources, (3) understand visitors, especially the ones who don't convert, (4) gather market intelligence, (5) find the hidden wealth (unused proof) in the business, (6) prioritize an experimental strategy, (7) design challenger pages, (8) run the experiments, (9) transfer winners to other media.
 
 **Why it works:** Random optimization skips research. The process forces you to understand visitors before changing anything, so every change rests on evidence, not opinion.
 
@@ -39,7 +39,7 @@ Scientific, customer-centric approach to conversion rate optimization based on t
 - "What's preventing you from [action] today?" (exit survey to discover objections)
 - "Here's what [X] customers found..." (counter-objection with social proof)
 
-See [funnel-analysis.md](references/funnel-analysis.md) when mapping the funnel -- step-by-step mapping, blocked-artery/missing-link diagnosis, industry funnel benchmarks, and impact-based prioritization.
+See [funnel-analysis.md](references/funnel-analysis.md) when mapping the funnel -- step-by-step mapping, blocked-artery/missing-link diagnosis, comparison with your own best rates, and impact-based prioritization.
 
 ### 2. Customer Research & Objections
 
@@ -142,7 +142,7 @@ See [OBJECTIONS.md](references/OBJECTIONS.md) when building the O/CO table -- pe
 - Format: "If we [change X], then [metric Y] will improve because [reason based on research]"
 - Define primary (decides winner), secondary (monitoring), and guardrail (must not decrease) metrics before testing
 - ICE, 1-10 each: Impact (could this double conversion?), Confidence (how strong is the research?), Ease (how easy to implement?); prioritize by the average
-- The 10x screen: if a change couldn't 10x results, deprioritize it. Worth testing: complete redesign, new value proposition, fundamentally different offer. Not worth testing: button color, font size, image swap
+- The bold-change screen: if a change couldn't plausibly double conversion, deprioritize it. Worth testing: complete redesign, new value proposition, fundamentally different offer, a headline rebuilt from customer language. Not worth testing: button color, font size, image swap
 
 **Worked example:** "Customer language from surveys will lift signups because visitors see their own words" scores I:8, C:9, E:10 = 9.0 -- a top-priority test. A button-color swap scores ~I:2, C:2, E:10 = 4.7 and gets skipped despite being trivial to build.
 
@@ -159,7 +159,7 @@ See [testing-methodology.md](references/testing-methodology.md) when prioritizin
 **Why it works:** Without rigor you can't distinguish real improvements from random variation -- peeking, undersized samples, and ignored practical significance all manufacture false winners.
 
 **Key insights:**
-- Calculate required sample size BEFORE starting (baseline rate, minimum detectable effect, 80% power, 95% significance)
+- Calculate required sample size BEFORE starting (baseline rate, minimum detectable effect, 80% power, 95% significance); from a 5% baseline, detecting 5% → 6% takes about 8,200 visitors per variant, 5% → 10% about 430
 - Run at least one full business cycle (1-2 weeks), covering weekdays AND weekends
 - Never peek at results and stop early -- it dramatically inflates false positives
 - Practical significance matters: a statistically significant 0.1% lift isn't worth implementation complexity
@@ -178,6 +178,8 @@ See [testing-methodology.md](references/testing-methodology.md) when prioritizin
 - "We increased [metric] by [X]% with [Y]% confidence over [Z] weeks"
 - "Test showed no significant difference, teaching us that [insight about customers]"
 - Document learnings: Test, Hypothesis, Result, Learning, Applicable to
+
+See [testing-methodology.md](references/testing-methodology.md) before launching or calling a test -- the sample-size formula, duration rules, and how to read a p-value.
 
 **Reporting rule:** Decide sample size and duration up front, then report whatever the pre-set test returns -- never stop early on a peeked "winner," rerun a test until it yields the answer you want, or bury an inconclusive result. (This is the one honest-reporting constraint for the whole methodology.)
 
@@ -205,7 +207,7 @@ Audit any landing page or conversion flow:
 | Do we have an O/CO table? | Objections go unanswered | Build it from research; place counters at friction points |
 | Is the value proposition clear within 5 seconds? | Visitors bounce before understanding | Run a 5-second test; rewrite headline in customer language |
 | Are persuasion assets visible (testimonials, awards, guarantees)? | Claims without proof aren't believed | Audit assets, acquire missing ones, display prominently |
-| Have we mapped the funnel for blocked arteries? | Optimizing the wrong page | Map traffic per stage, compare to benchmarks, prioritize |
+| Have we mapped the funnel for blocked arteries? | Optimizing the wrong page | Map traffic per stage, compare to your own best rates, prioritize |
 | Is the path free of UX blockers (speed, mobile, form length)? | Friction kills converts who already decided to act | Fix load time, mobile layout, and over-long forms first |
 
 ## Further Reading
