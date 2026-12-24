@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/obviously-awesome)](https://skillzbench.com/skills/obviously-awesome)
 
-'Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions "positioning", "competitive alternatives", "how to position", "market category", "positioning canvas", "repositioning", "category creation", "what category are we in", or "why prospects dont get what we do". Also trigger when launching a new product, entering a crowded market, or diagnosing why prospects dont grasp the product''s value. Covers the positioning canvas and team workshops. For customer jobs analysis, see jobs-to-be-done. For go-to-market, see crossing-the-chasm.'
+'Decide what your product is, who it is for, and what to compare it with, so buyers get it quickly. Use for "people don''t understand what we do", "what category are we in", "how are we different", "we need to reposition". For writing the website copy, use storybrand-messaging.'
 
 Mirrored from [skillzbench.com/skills/obviously-awesome](https://skillzbench.com/skills/obviously-awesome) — Trust Score, benchmarks and install options live there.
