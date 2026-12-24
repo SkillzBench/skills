@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/cold-start-problem)](https://skillzbench.com/skills/cold-start-problem)
 
-'Launch and grow products that are useless until other people join: marketplaces, social and team apps. Use for "chicken and egg", "no buyers or sellers yet", "how do I get my first users", or "which city first". For getting people to share or talk about a product, see contagious.'
+'Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for "chicken and egg" or "no buyers or sellers yet". To get people to share a product, see contagious.'
 
 Mirrored from [skillzbench.com/skills/cold-start-problem](https://skillzbench.com/skills/cold-start-problem) — Trust Score, benchmarks and install options live there.
