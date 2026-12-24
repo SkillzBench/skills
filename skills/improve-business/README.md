@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/improve-business)](https://skillzbench.com/skills/improve-business)
 
-'Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates eight skills phase by phase - good-strategy-bad-strategy, traction-eos, high-output-management, team-topologies, drive-motivation, lean-analytics, negotiation, monetizing-innovation - asking the user questions at every decision point and recording results in the project docs/ folder (STRATEGY.md, OPERATIONS.md, METRICS.md, IMPROVE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to fix a business that has plateaued, diagnose why growth stalled, tighten strategy and execution, re-motivate a team, or says ''revenue is flat and I do not know why''. Starting from scratch with no customers: use create-business. Once the fundamentals work and the goal is expansion: use grow-business. When the product itself drags the business down: use improve-app. For one framework in isolation, invoke that skill directly.'
+'Find out why an established business has stalled and fix it, step by step: strategy, execution, team, metrics, pricing. Use for ''revenue is flat and I don''t know why'', a plateau, a team that has checked out, or underpricing. Basics work and you want more customers: grow-business.'
 
 Mirrored from [skillzbench.com/skills/improve-business](https://skillzbench.com/skills/improve-business) — Trust Score, benchmarks and install options live there.
