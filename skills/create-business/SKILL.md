@@ -45,7 +45,7 @@ Ask these before creating the tracker (skip any already answered):
 6. What is your runway and deadline? (sets phase depth and whether to defer strategy phases)
 7. Is any product already built? (if so this may be the wrong journey — route to grow-business or improve-business)
 
-Phase-skip heuristics: skip Phase 1 when a validated job statement with three dimensions already exists in CUSTOMER.md; skip Phase 3 when a working prototype has already been tested with 5+ target users; defer Phase 6 for a clearly-differentiated niche until the kernel is set; defer Phases 5-10 until Phase 2 returns real commitments — no strategy on unvalidated demand. Then create `docs/CREATE-BUSINESS-PLAN.md` from the template, status every phase, and confirm the plan. Done when `docs/CREATE-BUSINESS-PLAN.md` exists with every phase statused and the user has confirmed the plan.
+Phase-skip heuristics: skip Phase 1 when a validated job statement with three dimensions already exists in CUSTOMER.md; skip Phase 3 when a working prototype has already been tested with 5+ target users; skip Phase 6 when the niche is already clearly differentiated and customers say so unprompted; defer Phases 5-10 until Phase 2 returns real commitments — no strategy on unvalidated demand. Then create `docs/CREATE-BUSINESS-PLAN.md` from the template, status every phase, and confirm the plan. Done when `docs/CREATE-BUSINESS-PLAN.md` exists with every phase statused and the user has confirmed the plan.
 
 ## Phases
 
@@ -167,7 +167,7 @@ Phase-skip heuristics: skip Phase 1 when a validated job statement with three di
 
 **Brief (fallback):** Customers reveal a range: ask what feels acceptable, expensive, prohibitive; trust only the top-box purchase probability. Avoid the four failures — feature shock, minivation (near-100% win rate with no pushback), hidden gem, undead. Segment by value and willingness to pay, never demographics. Package leader / filler / killer; design the middle tier first; pull killer features into add-ons. Choose the price metric before the price level.
 
-**Invoke:** Use the `monetizing-innovation` skill with the offer from OFFER.md and segments from CUSTOMER.md. Ask for a willingness-to-pay interview script (acceptable / expensive / prohibitive), a leader/filler/killer classification, good-better-best tiers, and a price metric. Hand the WTP script to the user and pause `awaiting-evidence` for real calls; record the approved script in docs/OFFER.md under a `### WTP Interview Script` subsection of `## Willingness-to-Pay Evidence` so it survives the pause.
+**Invoke:** Use the `monetizing-innovation` skill with the offer from OFFER.md, the best-fit customer from POSITIONING.md, and the interview evidence from CUSTOMER.md. Ask for a willingness-to-pay interview script (acceptable / expensive / prohibitive), a leader/filler/killer classification, good-better-best tiers, and a price metric. Hand the WTP script to the user and pause `awaiting-evidence` for real calls; record the approved script in docs/OFFER.md under a `### WTP Interview Script` subsection of `## Willingness-to-Pay Evidence` so it survives the pause.
 
 **Decide with the user:** Which price metric to charge on (per seat / per unit of value) and the good-better-best tier boundaries. Recommend a metric that tracks delivered value so revenue compounds.
 
@@ -217,10 +217,10 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 Exit checklist — every box tied to an artifact that must exist:
 
-- [ ] CUSTOMER.md holds a validated job statement and 5+ evidence rows with real commitments
+- [ ] CUSTOMER.md holds a validated job statement and 5+ evidence rows, 3+ of them with a real commitment
 - [ ] EXPERIMENTS.md shows the riskiest assumption tested with a recorded verdict
 - [ ] STRATEGY.md has a kernel (diagnosis, guiding policy, coherent actions), a no-list, an ERRC grid, and a chosen beachhead with its whole-product checklist
 - [ ] POSITIONING.md one-liner passes the 30-second outsider test
 - [ ] OFFER.md holds a priced Grand Slam offer backed by willingness-to-pay evidence and a price metric
 
-Close the tracker: every phase `done` or `skipped: reason`, and any open Next Actions carried into the relevant artifacts. Forward routing: when the beachhead is chosen and first customers are paying, continue with the `grow-business` skill to add revenue and customers. When the validated idea needs a software product built, continue with the `create-app` skill.
+Close the tracker: every phase `done`, `skipped: reason`, or `deferred: reason`, and any open Next Actions carried into the relevant artifacts. Forward routing: when the beachhead is chosen and first customers are paying, continue with the `grow-business` skill to add revenue and customers. When the validated idea needs a software product built, continue with the `create-app` skill.
