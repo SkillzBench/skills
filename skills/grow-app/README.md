@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/grow-app)](https://skillzbench.com/skills/grow-app)
 
-'Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop, an activated first run, and one metric the whole team trusts. Orchestrates eight skills phase by phase - hooked-ux, improve-retention, continuous-discovery, lean-ux, inspired-product, lean-analytics, microinteractions, drive-motivation - asking the user questions at every decision point and recording results in the project docs/ folder (PRODUCT.md, METRICS.md, GROW-APP-PLAN.md) so the journey resumes across sessions. Use when the user wants to lift activation and retention, design a habit loop, fix a leaky onboarding funnel, or says ''users sign up then disappear''. Do not use to fix broken UX or performance that no engagement mechanic can paper over - run improve-app first; if there is no app yet, use create-app. For one framework in isolation, invoke that skill directly.'
+'Get app users to come back, step by step: fix activation, build habits and track retention. Use for ''users sign up then disappear'', low day-7 or day-30 retention, flat daily use, or people not returning after onboarding. App feels clumsy or confusing to use: improve-app.'
 
 Mirrored from [skillzbench.com/skills/grow-app](https://skillzbench.com/skills/grow-app) — Trust Score, benchmarks and install options live there.
