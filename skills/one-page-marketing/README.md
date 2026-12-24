@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/one-page-marketing)](https://skillzbench.com/skills/one-page-marketing)
 
-'Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions "marketing plan", "marketing strategy", "target market", "USP", "lead nurture", "customer lifetime value", "PVP Index", or "I dont know where to start with marketing". Also trigger when building a marketing plan from scratch, choosing acquisition channels, or designing end-to-end customer-lifecycle campaigns. Covers the PVP Index, channel selection, and advocacy systems. For brand messaging, see storybrand-messaging. For conversion optimization, see cro-methodology.'
+'Build a simple marketing plan for a small business, from picking a target customer to referrals. Use for "I don''t know where to start with marketing", "which channels should we use", "we need a marketing plan", or "leads go cold". To fix one page that doesn''t convert, use cro-methodology.'
 
 Mirrored from [skillzbench.com/skills/one-page-marketing](https://skillzbench.com/skills/one-page-marketing) — Trust Score, benchmarks and install options live there.
