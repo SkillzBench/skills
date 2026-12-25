@@ -1,4 +1,6 @@
 
+If a gbrain tool this skill names is not in your tool list, load it first: `request_tools {"tools":["<name>"]}` (one call takes several names).
+
 # book-mirror — Personalized Chapter-by-Chapter Book Analysis
 
 > **Convention:** see [_brain-filing-rules.md](../_brain-filing-rules.md) for the
