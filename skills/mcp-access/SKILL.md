@@ -1,4 +1,6 @@
 
+If a gbrain tool this skill names is not in your tool list, load it first: `request_tools {"tools":["<name>"]}` (one call takes several names).
+
 # MCP access and administration
 
 Use [MCP administration](https://github.com/garrytan/gbrain/blob/master/docs/mcp/ADMIN.md) for the exact commands and
