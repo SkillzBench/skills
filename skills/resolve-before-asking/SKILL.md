@@ -1,4 +1,6 @@
 
+If a gbrain tool this skill names is not in your tool list, load it first: `request_tools {"tools":["<name>"]}` (one call takes several names).
+
 # Resolve Before Asking — Exhaust the Brain Before Bothering the User
 
 > **Convention:** see [conventions/brain-first.md](../conventions/brain-first.md)
