@@ -1,4 +1,6 @@
 
+If a gbrain tool this skill names is not in your tool list, load it first: `request_tools {"tools":["<name>"]}` (one call takes several names).
+
 # company-brainify — Personal → Team-Brain Sanitization
 
 > **Conventions:** [brain-first](../conventions/brain-first.md) (discovery runs
