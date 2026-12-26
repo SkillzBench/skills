@@ -1,4 +1,6 @@
 
+If a gbrain tool this skill names is not in your tool list, load it first: `request_tools {"tools":["<name>"]}` (one call takes several names).
+
 # strategic-reading — Applied Analysis from Source Texts
 
 > **Convention:** see [conventions/quality.md](../conventions/quality.md) for
