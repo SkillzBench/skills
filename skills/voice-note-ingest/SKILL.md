@@ -173,7 +173,7 @@ Follow the [agent operator protocol](../conventions/agent-operator-protocol.md) 
 
 ## Anti-Patterns
 
-- Uploading raw audio to a cloud transcriber or calling `gbrain files upload-raw` before the target page exists (orphans audio in `unsorted/`).
+- Uploading raw audio to a transcriber the user hasn't set up, or calling `gbrain files upload-raw` before the target page exists (orphans audio in `unsorted/`).
 - Hashing the transcript instead of raw input bytes for `source_id`.
 - Filing private reflections under `personal/` on a shared workspace without explicit confirmation.
 - Calling local-only `file_upload` on Hosted MCP or leaving temporary transcript files on disk.
