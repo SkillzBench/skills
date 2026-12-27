@@ -35,6 +35,6 @@ python skills/blender-core/scripts/run_in_blender.py --blend uv.blend --tool tex
 
 ## Check exceptions
 
-`--lightmap` adds `UVMap_Lightmap` and restores the first UV layer. Require unique, padded coverage for lightmaps. Stacked mirrored shells and repeating trim strips can be intentional for surface textures. Separate overlapping islands during unique bakes. For UDIMs check each tile and keep image sources tiled.
+`--method lightmap` only adds `UVMap_Lightmap` and keeps authored UVs. `--lightmap` adds it after repacking the active layer with another method. Require unique, padded coverage for lightmaps. Stacked mirrored shells and repeating trim strips can be intentional for surface textures. Separate overlapping islands during unique bakes. For UDIMs check each tile and keep image sources tiled.
 
 Verify a checker grid on the evaluated mesh and inspect `qa_check` for zero-area faces and approximate overlap. Its raster is per object and can miss tiny or cross-object overlaps. Review the full atlas in the UV Editor. In Blender 5.x UV selection state is shared across maps. Confirm the active layer and selected faces before invoking an Edit Mode operator.
