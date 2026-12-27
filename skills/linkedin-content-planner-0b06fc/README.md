@@ -1,0 +1,7 @@
+# linkedin-content-planner
+
+[![SkillzBench](https://skillzbench.com/api/badge/linkedin-content-planner-0b06fc)](https://skillzbench.com/skills/linkedin-content-planner-0b06fc)
+
+"Generate a 7-day LinkedIn content plan from a theme, audience, and pillars. Produces per-day post pillar, format, hook type, CTA, posting time, daily comment targets, and a weekly inbound-readiness check. Use when the user wants to plan a week or month of content, not draft a single post (use linkedin-post-writer)."
+
+Mirrored from [skillzbench.com/skills/linkedin-content-planner-0b06fc](https://skillzbench.com/skills/linkedin-content-planner-0b06fc) — Trust Score, benchmarks and install options live there.
