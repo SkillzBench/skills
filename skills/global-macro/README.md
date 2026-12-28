@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/global-macro)](https://skillzbench.com/skills/global-macro)
 
-"Macro for cross-asset allocation: cycle positioning (Merrill Lynch clock), Fed, PBOC and ECB policy, FX, capital flows and geopolitics, scored into allocation tilts. Use for macro or rates questions."
+"Macro releases, historical vintages and cross-asset allocation: dated revisions, Fed, PBOC and ECB policy, FX and economic cycles."
 
 Mirrored from [skillzbench.com/skills/global-macro](https://skillzbench.com/skills/global-macro) — Trust Score, benchmarks and install options live there.
