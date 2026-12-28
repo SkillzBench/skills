@@ -1,6 +1,10 @@
 
 # Correlation and Cointegration Analysis
 
+For diversification, daily return correlation or portfolio volatility from tickers, call
+`portfolio_risk_xray(symbols=["510300.SH","518880.SH"], start_date="2025-01-01", end_date="2025-12-31")`
+directly with the requested dates and symbols. Omitted weights mean equal weights. Inspect return observations, exclusions, source and interval. Report signed correlation, not average absolute correlation. Stop when answered. No function search or duplicate bar fetch is needed.
+
 ## Overview
 
 Correlation analysis is a foundational tool for pairs trading, portfolio construction, and risk management. This skill covers four analysis modes (co-movement discovery / return-correlation deep dive / sector clustering / realized correlation), a full cointegration-testing framework, cross-market linkage analysis, and the complete workflow from analytics to pair-trading signals.
