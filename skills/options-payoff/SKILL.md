@@ -1,6 +1,8 @@
 
 # Options Payoff — Option P&L Analysis Methodology
 
+For expiration, assignment or delivery, load portfolio_summary and discover review={"fields":"options"}. Compute review.options first, even for a standalone local scenario. Use one row per outcome, a signed contract count, verified contract terms and separate scenario spot. Leave unknown margin assumptions unset. Use review.joint for portfolio shocks and review.package for the fill timing of multiple legs. A payoff chart alone does not reconcile shares and cash.
+
 ## Overview
 
 This skill is designed for option strategy analysis scenarios within the Vibe-Trading quantitative framework, covering:
