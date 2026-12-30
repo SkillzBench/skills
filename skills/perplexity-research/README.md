@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/perplexity-research)](https://skillzbench.com/skills/perplexity-research)
 
-Brain-augmented web research. Asks Perplexity about a topic, with a short summary of what the brain already knows, and returns what is NEW with citations. Sends page content only after the user agrees. Use for current-state checks and freshness deltas on topics. NOT for simple URL fetches (use web_fetch) or brain-only queries (use gbrain query).
+Search the web for what's new on a topic, compared with what the brain already knows, from credible sources with citations. Use for current state and recent changes, not to fetch one URL. Asks before it sends page content.
 
 Mirrored from [skillzbench.com/skills/perplexity-research](https://skillzbench.com/skills/perplexity-research) — Trust Score, benchmarks and install options live there.
