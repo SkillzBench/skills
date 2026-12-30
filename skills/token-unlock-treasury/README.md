@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/token-unlock-treasury)](https://skillzbench.com/skills/token-unlock-treasury)
 
-"Token unlock schedules and project treasuries: cliffs, vesting, team and investor releases, sell-pressure forecasts. Use before or around a token unlock."
+"Vesting, unlock cliffs, team allocations and treasuries."
 
 Mirrored from [skillzbench.com/skills/token-unlock-treasury](https://skillzbench.com/skills/token-unlock-treasury) — Trust Score, benchmarks and install options live there.
