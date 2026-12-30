@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/hedging-strategy)](https://skillzbench.com/skills/hedging-strategy)
 
-"Hedge design: beta hedges, option protection, tail and cross-asset hedges, hedge ratios and cost. Use to protect an existing position or portfolio."
+"Beta hedges, protective puts, tail risk and hedge ratios."
 
 Mirrored from [skillzbench.com/skills/hedging-strategy](https://skillzbench.com/skills/hedging-strategy) — Trust Score, benchmarks and install options live there.
