@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/article-enrichment)](https://skillzbench.com/skills/article-enrichment)
 
-Transform raw article text dumps in the brain into structured pages with executive summary, verbatim quotes, key insights, why-it-matters, and cross-references. Replaces walls-of-text with quotable, actionable brain pages.
+'Turn raw article text saved in the brain into a page worth rereading: summary, exact quotes, key insights and why it matters. Use to enrich one article or a batch.'
 
 Mirrored from [skillzbench.com/skills/article-enrichment](https://skillzbench.com/skills/article-enrichment) — Trust Score, benchmarks and install options live there.
