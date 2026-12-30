@@ -427,11 +427,11 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [content-engine](./skills/content-engine/SKILL.md) | writing-content | MIT | -12.50pp | [page](https://skillzbench.com/skills/content-engine) |
 | [content-strategy](./skills/content-strategy/SKILL.md) | marketing-seo | MIT | +0.00pp | [page](https://skillzbench.com/skills/content-strategy) |
 | [context-and-decisions](./skills/context-and-decisions/SKILL.md) | documents | MIT | +0.00pp | [page](https://skillzbench.com/skills/context-and-decisions) |
-| [context-audit](./skills/context-audit/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/context-audit) |
+| [context-audit](./skills/context-audit/SKILL.md) | agents-meta | MIT | -12.50pp | [page](https://skillzbench.com/skills/context-audit) |
 | [context-engineering](./skills/context-engineering/SKILL.md) | agents-meta | MIT | +25.00pp | [page](https://skillzbench.com/skills/context-engineering) |
 | [context-restore](./skills/context-restore/SKILL.md) | agents-meta | MIT | -25.00pp | [page](https://skillzbench.com/skills/context-restore) |
 | [context-save](./skills/context-save/SKILL.md) | agents-meta | MIT | +25.00pp | [page](https://skillzbench.com/skills/context-save) |
-| [continuous-discovery](./skills/continuous-discovery/SKILL.md) | research-analysis | MIT | +25.00pp | [page](https://skillzbench.com/skills/continuous-discovery) |
+| [continuous-discovery](./skills/continuous-discovery/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/continuous-discovery) |
 | [contract-and-proposal-writer](./skills/contract-and-proposal-writer/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/contract-and-proposal-writer) |
 | [contrarian-setup-gate](./skills/contrarian-setup-gate/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/contrarian-setup-gate) |
 | [control-browser](./skills/control-browser/SKILL.md) | coding-testing | LicenseRef-AIQ-Labs-Seed | +0.00pp | [page](https://skillzbench.com/skills/control-browser) |
@@ -496,7 +496,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [daytona-cloud-server](./skills/daytona-cloud-server/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/daytona-cloud-server) |
 | [daytona-dev](./skills/daytona-dev/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/daytona-dev) |
 | [db-repair](./skills/db-repair/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/db-repair) |
-| [dcf-model](./skills/dcf-model/SKILL.md) | spreadsheets-data | MIT | +37.50pp | [page](https://skillzbench.com/skills/dcf-model) |
+| [dcf-model](./skills/dcf-model/SKILL.md) | spreadsheets-data | MIT | +20.83pp | [page](https://skillzbench.com/skills/dcf-model) |
 | [ddia-systems](./skills/ddia-systems/SKILL.md) | coding-testing | MIT | -12.50pp | [page](https://skillzbench.com/skills/ddia-systems) |
 | [deal-with-security-advisory](./skills/deal-with-security-advisory/SKILL.md) | security | MIT | +25.00pp | [page](https://skillzbench.com/skills/deal-with-security-advisory) |
 | [debugging-and-error-recovery](./skills/debugging-and-error-recovery/SKILL.md) | coding-testing | MIT | +25.00pp | [page](https://skillzbench.com/skills/debugging-and-error-recovery) |
@@ -1190,7 +1190,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [ship-it](./skills/ship-it/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/ship-it) |
 | [ship-learn-next](./skills/ship-learn-next/SKILL.md) | education-learning | MIT | — | [page](https://skillzbench.com/skills/ship-learn-next) |
 | [shipping-across-surfaces](./skills/shipping-across-surfaces/SKILL.md) | coding-testing | MIT | — | [page](https://skillzbench.com/skills/shipping-across-surfaces) |
-| [shipping-and-launch](./skills/shipping-and-launch/SKILL.md) | devops-cloud | MIT | +25.00pp | [page](https://skillzbench.com/skills/shipping-and-launch) |
+| [shipping-and-launch](./skills/shipping-and-launch/SKILL.md) | devops-cloud | MIT | +4.17pp | [page](https://skillzbench.com/skills/shipping-and-launch) |
 | [shipping-build-artifacts](./skills/shipping-build-artifacts/SKILL.md) | devops-cloud | MIT | — | [page](https://skillzbench.com/skills/shipping-build-artifacts) |
 | [signal-detector](./skills/signal-detector/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/signal-detector) |
 | [simple-english](./skills/simple-english/SKILL.md) | writing-content | MIT | — | [page](https://skillzbench.com/skills/simple-english) |
