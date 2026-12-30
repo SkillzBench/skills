@@ -2,6 +2,6 @@
 
 [![SkillzBench](https://skillzbench.com/api/badge/book-mirror)](https://skillzbench.com/skills/book-mirror)
 
-Take any book (EPUB/PDF), produce a personalized chapter-by-chapter analysis. Each chapter is summarized with brief quotes (The Chapter) and mirrored back to the reader's actual life (The Mirror) using brain context. The mirror observes and resonates — a friend pointing out parallels, NOT a consultant rearranging the reader's life, NOT a therapist assigning homework. The reader decides what to do about it. Layout is a top-aligned HTML table or stacked sections, never a bare markdown pipe table (pipe tables center-misalign uneven columns). Output is a single brain page at media/books/<slug>-personalized.md plus an optional PDF via brain-pdf.
+'Go through a book (EPUB or PDF) chapter by chapter: what it says, beside what it echoes in the reader''s own life, from the brain. Use for a personal version of a book. It points out parallels and gives no advice.'
 
 Mirrored from [skillzbench.com/skills/book-mirror](https://skillzbench.com/skills/book-mirror) — Trust Score, benchmarks and install options live there.
