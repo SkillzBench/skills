@@ -4,13 +4,10 @@
 Detect common data quality issues in market analysis documents before
 publication. The checker validates five categories: price scale consistency,
 instrument notation, date/weekday accuracy, allocation totals, and unit usage.
-All findings are advisory -- they flag potential issues for human review rather
-than blocking publication.
-
-The skill has two modes. The markdown checker above is advisory. The
-**research panel mode** (see "Research Panel Mode" below) is an offline,
-structural gate for point-in-time equity research panels: it can block, and it
-never reports "no edge".
+The Markdown checker flags issues for human review. The **research panel
+mode** can block a structurally incomplete historical dataset. **Panel
+comparison** locates discrepancies between two or more supplied snapshots
+and retains each panel's own checks.
 
 ## When to Use
 
@@ -199,10 +196,39 @@ verified against the provider. Downstream skills should gate on `status` and
 `check_hash`, which also covers the thresholds and gate flags. Reject a PASS or
 WARN report that has any `gate_flags` entry unless the user explicitly opts in.
 
+## Panel Comparison
+
+Use this optional offline comparison before repeating a study with different
+providers or retrieval dates. Ask for at least two research panel manifests
+with a common durable `security_id` namespace. Read
+`references/panel-comparison.md` for the additional columns and declarations.
+Record the upstream feed and currency when known. Keep a dated `symbol`
+column for ticker changes. Never infer IDs from matching tickers.
+
+```bash
+python3 skills/data-quality-checker/scripts/compare_research_panels.py \
+  --manifest north/manifest.json --manifest south/manifest.json \
+  --abs-tol 0.01 --rel-tol 0.0001 --output-dir reports/
+```
+
+Declare the price and dividend tolerances before comparing. Both default to
+zero. Start with the Markdown summary for each pair and inspect the JSON
+discrepancy table for the earliest affected date, missing keys and largest
+differences. State coverage, incompatible bases and any shared or unknown
+upstream source. Do not fill gaps, select a provider or treat snapshot
+agreement as independent verification.
+
+Exit 0 means the comparison completed, including any disagreements. Exit 1
+produces an `INSUFFICIENT_DATA` report if a panel is blocked or a pair lacks
+aligned observations. Exit 2 means a usage, input or write error. Preserve
+the single-panel flags and hashes for downstream checks.
+
 ## Resources
 
 - `scripts/check_data_quality.py` -- Main validation script
 - `scripts/check_research_panel.py` -- Research panel CLI and report builder
+- `scripts/compare_research_panels.py`, `scripts/panel_comparison.py` -- Offline snapshot comparison
+- `references/panel-comparison.md` -- Comparison fields, tolerances and report contract
 - `scripts/research_panel_io.py`, `scripts/research_panel_checks.py` -- Loading and structural checks
 - `references/research-panel-contract.md` -- Research panel input and report contract
 - `assets/research_panel_example/` -- Synthetic clean and broken panels
