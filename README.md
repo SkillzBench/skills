@@ -440,7 +440,7 @@ one; AIQ-authored skills are MIT like this repo's packaging.
 | [conversation-archive](./skills/conversation-archive/SKILL.md) | productivity-automation | MIT | — | [page](https://skillzbench.com/skills/conversation-archive) |
 | [conversion-optimization](./skills/conversion-optimization/SKILL.md) | marketing-seo | MIT | -12.50pp | [page](https://skillzbench.com/skills/conversion-optimization) |
 | [convert-documents-to-markdown](./skills/convert-documents-to-markdown/SKILL.md) | documents | MIT | — | [page](https://skillzbench.com/skills/convert-documents-to-markdown) |
-| [convertible-bond](./skills/convertible-bond/SKILL.md) | research-analysis | MIT | — | [page](https://skillzbench.com/skills/convertible-bond) |
+| [convertible-bond](./skills/convertible-bond/SKILL.md) | research-analysis | MIT | +0.00pp | [page](https://skillzbench.com/skills/convertible-bond) |
 | [copywriting](./skills/copywriting/SKILL.md) | marketing-seo | LicenseRef-AIQ-Labs-Seed | +0.00pp | [page](https://skillzbench.com/skills/copywriting) |
 | [correction-pipeline](./skills/correction-pipeline/SKILL.md) | agents-meta | MIT | — | [page](https://skillzbench.com/skills/correction-pipeline) |
 | [correlation-analysis](./skills/correlation-analysis/SKILL.md) | research-analysis | MIT | +12.50pp | [page](https://skillzbench.com/skills/correlation-analysis) |
